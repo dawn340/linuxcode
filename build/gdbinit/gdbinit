@@ -1,0 +1,2 @@
+source /home/dawn/esp32/ble/build/gdbinit/symbols
+source /home/dawn/esp32/ble/build/gdbinit/connect

@@ -1,0 +1,603 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40022ef0
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (150) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e806ch (950380) map[0m
+[0;32mI (332) esp_image: segment 3: paddr=00138094 vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (341) esp_image: segment 4: paddr=00141040 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (349) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (349) boot: Disabling RNG early entropy source...[0m
+[0;32mI (361) cpu_start: Unicore app[0m
+[0;33mW (370) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (376) cpu_start: Pro cpu start user code[0m
+[0;32mI (377) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (377) cpu_start: Application information:[0m
+[0;32mI (380) cpu_start: Project name:     main[0m
+[0;32mI (384) cpu_start: App version:      1[0m
+[0;32mI (389) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (395) cpu_start: ELF file SHA256:  e59461ef4...[0m
+[0;32mI (400) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (407) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (412) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (416) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (421) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (428) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (434) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (441) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (448) spi_flash: detected chip: generic[0m
+[0;32mI (452) spi_flash: flash io: dio[0m
+[0;33mW (455) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (469) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (479) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (486) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (493) coexist: coex firmware version: 79504ce[0m
+[0;32mI (499) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (514) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (514) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (524) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (524) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (534) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (544) 初始化NVS数据完成: 成功[0m
+[0;32mI (544) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) st7789: create esp_lcd_new_panel[0m
+[0;32mI (564) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1424) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1434) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1464) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1464) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1464) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1464) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1534) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1554) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1554) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1554) BLE_CFG: advertising start successfully[0m
+[0;32mI (1564) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1574) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;32mI (1574) main_task: Returned from app_main()[0m
+[0;32mI (1604) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (2614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (3614) ina219: 总线电压: 1.048 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (4614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (5614) ina219: 总线电压: 1.048 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (6614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (7614) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (8614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (9614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (10614) ina219: 总线电压: 1.048 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (11614) ina219: 总线电压: 1.044 V | 分流电压: 0.000720 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (12614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (13614) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (14614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (15614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (16614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (17614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (18614) ina219: 总线电压: 1.040 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (19614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (20614) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (21614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (22614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (23614) ina219: 总线电压: 1.048 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (24614) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (25614) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (26614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (27614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (28614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (29614) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (30614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (31614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (32614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (33614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (34614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (35614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (36614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (37614) ina219: 总线电压: 1.048 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (38614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (39614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (40614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (41614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (42614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (43614) ina219: 总线电压: 1.048 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (44614) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (45614) ina219: 总线电压: 1.048 V | 分流电压: 0.000790 V | 当前: 0.008 A | 功率: 0.010 W[0m
+[0;32mI (46614) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (47614) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (48614) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (49614) i2cdev_legacy: i2c_master_cmd_begin failed for read_reg: -1 (ESP_FAIL)[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x4200f430
+file: "./main/ina2199.c" line 35
+func: Voltage_acquisitiontask
+expression: ina219_get_bus_voltage(&dev, &bus_v)
+
+abort() was called at PC 0x4080f511 on core 0
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x4080f51c  SP      : 0x40837d30  GP      : 0x408166e0  
+TP      : 0x40804eb4  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x40837d94  A0      : 0x40837d5c  A1      : 0x40837d92  
+A2      : 0x00000000  A3      : 0x40837d89  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x60000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x4080f51c in esp_system_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/port/esp_system_chip.c:93
+#2  0x40814ba0 in abort () at /home/dawn/esp32/esp-idf/components/newlib/abort.c:38
+#3  0x4080f514 in _esp_error_check_failed (rc=<optimized out>, file=file@entry=0x420f4c2c "", line=line@entry=35, function=function@entry=0x42110af0 <__func__.0> "", expression=expression@entry=0x420f4d08 "") at /home/dawn/esp32/esp-idf/components/esp_system/esp_err.c:50
+#4  0x4200f434 in Voltage_acquisitiontask (pv=<error reading variable: value has been optimized out>) at /home/dawn/esp32/ble/main/ina2199.c:35
+#5  0x40810562 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:255
+
+
+
+ELF file SHA256: e59461ef4
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e806ch (950380) map[0m
+[0;32mI (558) esp_image: segment 3: paddr=00138094 vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (575) esp_image: segment 4: paddr=00141040 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (590) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (591) boot: Disabling RNG early entropy source...[0m
+[0;32mI (602) cpu_start: Unicore app[0m
+[0;33mW (612) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (618) cpu_start: Pro cpu start user code[0m
+[0;32mI (619) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (619) cpu_start: Application information:[0m
+[0;32mI (622) cpu_start: Project name:     main[0m
+[0;32mI (626) cpu_start: App version:      1[0m
+[0;32mI (631) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (637) cpu_start: ELF file SHA256:  e59461ef4...[0m
+[0;32mI (642) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (649) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (654) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (658) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (663) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (670) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (676) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (683) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (690) spi_flash: detected chip: generic[0m
+[0;32mI (694) spi_flash: flash io: dio[0m
+[0;33mW (698) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (711) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (721) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (728) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (735) coexist: coex firmware version: 79504ce[0m
+[0;32mI (741) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (746) main_task: Started on CPU0[0m
+[0;32mI (746) main_task: Calling app_main()[0m
+[0;32mI (756) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (756) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (766) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (766) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (776) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (786) 初始化NVS数据完成: 成功[0m
+[0;32mI (786) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (796) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) st7789: create esp_lcd_new_panel[0m
+[0;32mI (806) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1666) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1676) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1706) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1706) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1706) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1706) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1776) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1796) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1816) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1816) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1816) BLE_CFG: advertising start successfully[0m
+[0;32mI (1826) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1826) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;31mE (1846) i2cdev_legacy: i2c_master_cmd_begin failed for read_reg: -1 (ESP_FAIL)[0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x4200f3a4
+file: "./main/ina2199.c" line 20
+func: Voltage_acquisitiontask
+expression: ina219_init(&dev)
+
+abort() was called at PC 0x4080f511 on core 0
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x4080f51c  SP      : 0x40837d30  GP      : 0x408166e0  
+TP      : 0x40804eb4  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x40837d94  A0      : 0x40837d5c  A1      : 0x40837d92  
+A2      : 0x00000000  A3      : 0x40837d89  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x4080f51c in esp_system_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/port/esp_system_chip.c:93
+#2  0x40814ba0 in abort () at /home/dawn/esp32/esp-idf/components/newlib/abort.c:38
+#3  0x4080f514 in _esp_error_check_failed (rc=<optimized out>, file=file@entry=0x420f4c2c "", line=line@entry=20, function=function@entry=0x42110af0 <__func__.0> "", expression=expression@entry=0x420f4c50 "") at /home/dawn/esp32/esp-idf/components/esp_system/esp_err.c:50
+#4  0x4200f3a8 in Voltage_acquisitiontask (pv=<optimized out>) at /home/dawn/esp32/ble/main/ina2199.c:20
+#5  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: e59461ef4
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e806ch (950380) map[0m
+[0;32mI (558) esp_image: segment 3: paddr=00138094 vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (575) esp_image: segment 4: paddr=00141040 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (590) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (591) boot: Disabling RNG early entropy source...[0m
+[0;32mI (602) cpu_start: Unicore app[0m
+[0;33mW (612) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (618) cpu_start: Pro cpu start user code[0m
+[0;32mI (619) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (619) cpu_start: Application information:[0m
+[0;32mI (622) cpu_start: Project name:     main[0m
+[0;32mI (626) cpu_start: App version:      1[0m
+[0;32mI (631) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (637) cpu_start: ELF file SHA256:  e59461ef4...[0m
+[0;32mI (642) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (649) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (654) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (658) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (663) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (670) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (676) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (683) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (690) spi_flash: detected chip: generic[0m
+[0;32mI (694) spi_flash: flash io: dio[0m
+[0;33mW (697) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (711) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (721) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (728) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (735) coexist: coex firmware version: 79504ce[0m
+[0;32mI (741) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (746) main_task: Started on CPU0[0m
+[0;32mI (746) main_task: Calling app_main()[0m
+[0;32mI (756) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (756) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (766) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (766) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (776) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (786) 初始化NVS数据完成: 成功[0m
+[0;32mI (786) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (796) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) st7789: create esp_lcd_new_panel[0m
+[0;32mI (806) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1666) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1676) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1706) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1706) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1706) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1706) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1776) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1796) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1806) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1806) BLE_CFG: advertising start successfully[0m
+[0;32mI (1806) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1816) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;32mI (1856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (1876) main_task: Returned from app_main()[0m
+[0;32mI (2856) ina219: 总线电压: 1.048 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (3856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (4856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (5856) ina219: 总线电压: 1.048 V | 分流电压: 0.000720 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (6856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (7856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (8856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (9856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (10856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (11856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (12856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (13856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (14856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (15856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (16856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (17856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (18856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (19856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (20856) ina219: 总线电压: 1.048 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (21856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (22856) ina219: 总线电压: 1.048 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (23856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (24856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (25856) ina219: 总线电压: 1.048 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (26856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (27856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (28856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (29856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (30856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (31856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (32856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (33856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (34856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (35856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (36856) ina219: 总线电压: 1.048 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (37856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (38856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (39856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (40856) ina219: 总线电压: 1.048 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (41856) ina219: 总线电压: 1.048 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (42856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (43856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (44856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (45856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (46856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (47856) ina219: 总线电压: 1.048 V | 分流电压: 0.000790 V | 当前: 0.007 A | 功率: 0.010 W[0m
+[0;32mI (48856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (49856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (50856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (51856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (52856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (53856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (54856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (55856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (56856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (57856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (58856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (59856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (60856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (61856) ina219: 总线电压: 1.048 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (62856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (63856) ina219: 总线电压: 1.048 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (64856) ina219: 总线电压: 1.048 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (65856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (66856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (67856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (68856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (69856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (70856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (71856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (72856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (73856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (74856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (75856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (76856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (77856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (78856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (79856) ina219: 总线电压: 1.044 V | 分流电压: 0.000720 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (80856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (81856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (82856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (83856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.008 A | 功率: 0.006 W[0m
+[0;32mI (84856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (85856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (86856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (87856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (88856) ina219: 总线电压: 1.048 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (89856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (90856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.008 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (91856) ina219: 总线电压: 1.048 V | 分流电压: 0.000530 V | 当前: 0.005 A | 功率: 0.006 W[0m
+[0;32mI (92856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (93856) ina219: 总线电压: 1.044 V | 分流电压: 0.000710 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (94856) ina219: 总线电压: 1.044 V | 分流电压: 0.000730 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (95856) ina219: 总线电压: 1.044 V | 分流电压: 0.000740 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (96856) ina219: 总线电压: 1.040 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (97856) ina219: 总线电压: 1.044 V | 分流电压: 0.000770 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (98856) ina219: 总线电压: 1.044 V | 分流电压: 0.000590 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (99856) ina219: 总线电压: 1.044 V | 分流电压: 0.000480 V | 当前: 0.005 A | 功率: 0.006 W[0m
+[0;32mI (100856) ina219: 总线电压: 1.044 V | 分流电压: 0.000550 V | 当前: 0.005 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (101856) ina219: 总线电压: 1.044 V | 分流电压: 0.000750 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (102856) ina219: 总线电压: 1.044 V | 分流电压: 0.000760 V | 当前: 0.007 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (103856) ina219: 总线电压: 1.044 V | 分流电压: 0.000690 V | 当前: 0.007 A | 功率: 0.006 W[0m
+[0;32mI (104856) ina219: 总线电压: 1.044 V | 分流电压: 0.000570 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (105856) ina219: 总线电压: 1.044 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (106856) ina219: 总线电压: 1.044 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (107856) ina219: 总线电压: 1.044 V | 分流电压: 0.000560 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (108856) ina219: 总线电压: 1.048 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (109856) ina219: 总线电压: 1.044 V | 分流电压: 0.000600 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (110856) ina219: 总线电压: 1.044 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (111856) ina219: 总线电压: 1.044 V | 分流电压: 0.000560 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (112856) ina219: 总线电压: 1.044 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (113856) ina219: 总线电压: 1.048 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (114856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (115856) ina219: 总线电压: 1.048 V | 分流电压: 0.000590 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (116856) ina219: 总线电压: 1.044 V | 分流电压: 0.000640 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (117856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (118856) ina219: 总线电压: 1.048 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (119856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (120856) ina219: 总线电压: 1.048 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (121856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (122856) ina219: 总线电压: 1.044 V | 分流电压: 0.000600 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (123856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (124856) ina219: 总线电压: 1.044 V | 分流电压: 0.000620 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (125856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (126856) ina219: 总线电压: 1.044 V | 分流电压: 0.000640 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (127856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (128856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (129856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (130856) ina219: 总线电压: 1.044 V | 分流电压: 0.000640 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (131856) ina219: 总线电压: 1.044 V | 分流电压: 0.000640 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (132856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (133856) ina219: 总线电压: 1.048 V | 分流电压: 0.000580 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (134856) ina219: 总线电压: 1.048 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (135856) ina219: 总线电压: 1.044 V | 分流电压: 0.000640 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (136856) ina219: 总线电压: 1.044 V | 分流电压: 0.000630 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (137856) ina219: 总线电压: 1.044 V | 分流电压: 0.000610 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (138856) ina219: 总线电压: 1.044 V | 分流电压: 0.000620 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (139856) ina219: 总线电压: 1.044 V | 分流电压: 0.000600 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (140856) ina219: 总线电压: 1.044 V | 分流电压: 0.000600 V | 当前: 0.006 A | 功率: 0.006 W[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (141856) ina219: 总线电压: 1.044 V | 分流电压: 0.000600 V | 当前: 0.006 A | 功率: 0.006 W[0m
+[0;32mI (142856) ina219: 总线电压: 1.044 V | 分流电压: 0.000590 V | 当前: 0.006 A | 功率: 0.006 W[0m

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/dawn/esp32/ble/build/CMakeFiles/bootloader
+/home/dawn/esp32/ble/build/CMakeFiles/bootloader.rule
+/home/dawn/esp32/ble/build/CMakeFiles/bootloader-complete.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/dawn/esp32/ble/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

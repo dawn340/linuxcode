@@ -1,0 +1,1502 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x7c (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001a360
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=33710h (210704) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=00043738 vaddr=40800000 size=0c8e0h ( 51424) load[0m
+[0;32mI (150) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=ea990h (960912) map[0m
+[0;32mI (334) esp_image: segment 3: paddr=0013a9b8 vaddr=4080c8e0 size=095f8h ( 38392) load[0m
+[0;32mI (343) esp_image: segment 4: paddr=00143fb8 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (351) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (351) boot: Disabling RNG early entropy source...[0m
+[0;32mI (363) cpu_start: Unicore app[0m
+[0;33mW (372) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (379) cpu_start: Pro cpu start user code[0m
+[0;32mI (379) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (379) cpu_start: Application information:[0m
+[0;32mI (382) cpu_start: Project name:     main[0m
+[0;32mI (387) cpu_start: App version:      1[0m
+[0;32mI (391) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (397) cpu_start: ELF file SHA256:  b1b212299...[0m
+[0;32mI (402) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (409) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (414) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (419) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (423) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (431) heap_init: At 4081D4D0 len 0005F140 (380 KiB): RAM[0m
+[0;32mI (437) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (443) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (450) spi_flash: detected chip: generic[0m
+[0;32mI (454) spi_flash: flash io: dio[0m
+[0;33mW (458) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (471) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (482) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (488) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (495) coexist: coex firmware version: 79504ce[0m
+[0;32mI (501) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (506) main_task: Started on CPU0[0m
+[0;32mI (506) main_task: Calling app_main()[0m
+[0;32mI (516) BLE_NVS_NAME: Read total battery capacity from NVS: 1111 mAh[0m
+[0;32mI (516) BLE_NVS_NAME: Read charging voltage from NVS: 50 V[0m
+[0;32mI (526) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1101 mAh[0m
+[0;32mI (526) BLE_NVS_NAME: Read name from NVS: abc[0m
+[0;32mI (536) 初始化NVS数据完成: 成功[0m
+[0;32mI (536) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (546) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (556) st7789: create esp_lcd_new_panel[0m
+[0;32mI (566) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1416) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1416) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1426) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1436) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1456) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1466) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1466) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1466) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1546) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1566) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1566) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1566) BLE_CFG: advertising start successfully[0m
+[0;32mI (1576) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;32mI (1576) main_task: Returned from app_main()[0m
+[0;32mI (1616) BAT: 总线电压=3.857 V | 当前电流=0.004700 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (1696) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (1696) BLE_CFG: 4b a8 d5 17 1b 60 [0m
+[0;32mI (1706) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (1706) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (2256) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (2596) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 32,latency = 0, timeout = 400[0m
+[0;32mI (2626) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (3196) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (3516) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (3516) BLE_CFG: 01 00 [0m
+[0;32mI (3536) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (3536) BLE_CFG: 00 [0m
+[0;33mW (3536) WEX_PUSH: Invalid data, skip (len=1, first=0x00)[0m
+[0;32mI (3556) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 32,latency = 0, timeout = 400[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (3596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (3596) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (3606) WEX_CONN: Processed 0x81, send ConnectAck (0x01)[0m
+[0;32mI (3606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (3606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (3616) BLE_NVS_NAME: Read total battery capacity from NVS: 1111 mAh[0m
+[0;32mI (3626) BLE_NVS_NAME: Read charging voltage from NVS: 50 V[0m
+[0;32mI (3626) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (3636) BLE_NVS_NAME: Read name from NVS: abc[0m
+[0;32mI (3646) WEX_INIT: 初始化加载完成[0m
+[0;32mI (3656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (3656) WEX_PORT: Sent WeXCube response: len=20, data=0xBE...[0m
+[0;32mI (3676) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (3676) WEX_PORT: Sent WeXCube response: len=20, data=0xEB...[0m
+[0;32mI (3686) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (3686) WEX_PORT: Sent WeXCube response: len=14, data=0x30...[0m
+[0;32mI (4636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (4636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (4636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (4646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (4646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (5596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (5596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (5606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (5606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (5636) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (6596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (6596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (6606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (6606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (6636) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (7596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (7596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (7606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (7606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (7636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (8596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (8596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (8606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (8606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (8636) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (9596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (9596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (9606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (9606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (9636) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (10596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (10596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (10606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (10606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (10636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (11596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (11596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (11606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (11606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (11636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (11756) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (11756) BLE_CFG: be 11 08 a1 01 01 eb ed [0m
+[0;32mI (11766) WEX_EVENT: 控件1按,等待输入(对应文本控件11)[0m
+[0;32mI (11876) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (11876) BLE_CFG: be 11 08 a1 01 00 eb ed [0m
+[0;32mI (11886) WEX_EVENT: 控件1按,等待输入(对应文本控件11)[0m
+[0;32mI (12596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (12596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (12606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (12606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (12636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (13596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (13596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (13606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (13606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (13636) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (14596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (14596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (14606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (14606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (14636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (15396) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 11, value :[0m
+[0;32mI (15396) BLE_CFG: be 11 0b a5 0b 32 32 32 32 eb ed [0m
+[0;32mI (15416) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (15416) WEX_PORT: Sent WeXCube response: len=11, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (15596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (15596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (15606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (15606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (15636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (15996) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (15996) BLE_CFG: be 11 08 a1 02 01 eb ed [0m
+[0;32mI (16006) WEX_EVENT: 控件1按,等待输入(对应文本控件22)[0m
+[0;32mI (16076) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (16076) BLE_CFG: be 11 08 a1 02 00 eb ed [0m
+[0;32mI (16086) WEX_EVENT: 控件1按,等待输入(对应文本控件22)[0m
+[0;32mI (16596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (16596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (16606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (16606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (16636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (17596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (17596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (17606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (17606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (17636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (18596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (18596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (18606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (18606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (18636) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (19636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (19636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (19636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (19656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (19656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (20596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (20596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (20606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (20606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (20636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (20876) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 10, value :[0m
+[0;32mI (20876) BLE_CFG: be 11 0a a5 16 36 2e 36 eb ed [0m
+[0;32mI (20896) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (20896) WEX_PORT: Sent WeXCube response: len=11, data=0xBE...[0m
+[0;32mI (21196) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (21196) BLE_CFG: be 11 08 a1 03 01 eb ed [0m
+[0;32mI (21206) WEX_EVENT: 控件1按,等待输入(对应文本控件33)[0m
+[0;32mI (21276) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (21276) BLE_CFG: be 11 08 a1 03 00 eb ed [0m
+[0;32mI (21286) WEX_EVENT: 控件1按,等待输入(对应文本控件33)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (21596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (21596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (21606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (21606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (21636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (22596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (22596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (22606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (22606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (22636) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (23556) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 10, value :[0m
+[0;32mI (23556) BLE_CFG: be 11 0a a5 21 36 2e 36 eb ed [0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (23576) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (23576) WEX_PORT: Sent WeXCube response: len=11, data=0xBE...[0m
+[0;32mI (23636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (23636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (23636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (23656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (23656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (23836) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (23836) BLE_CFG: be 11 08 a1 04 01 eb ed [0m
+[0;32mI (23846) WEX_EVENT: 控件1按,等待输入(对应文本控件44)[0m
+[0;32mI (23916) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (23916) BLE_CFG: be 11 08 a1 04 00 eb ed [0m
+[0;32mI (23926) WEX_EVENT: 控件1按,等待输入(对应文本控件44)[0m
+[0;32mI (24596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (24596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (24606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (24606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (24636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (25636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (25636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (25636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (25646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (25656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (26636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (26636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (26636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (26656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (26656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (27236) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 11, value :[0m
+[0;32mI (27236) BLE_CFG: be 11 0b a5 2c 34 35 34 38 eb ed [0m
+[0;32mI (27256) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (27256) WEX_PORT: Sent WeXCube response: len=11, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (27636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (27636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (27636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (27646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (27646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (28116) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (28116) BLE_CFG: be 11 08 a1 05 01 eb ed [0m
+[0;32mI (28126) WEX_EVENT: 控件1按,等待输入(对应文本控件55)[0m
+[0;32mI (28236) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (28236) BLE_CFG: be 11 08 a1 05 00 eb ed [0m
+[0;32mI (28246) WEX_EVENT: 控件1按,等待输入(对应文本控件55)[0m
+[0;32mI (28636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (28636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (28636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (28646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (28656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (29636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (29636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (29636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (29656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (29656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (30636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (30636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (30636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (30646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (30656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (31636) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (31636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (31636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (31656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (31656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (32636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (32636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (32636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (32646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (32656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (33596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (33596) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (33606) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (33606) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (33636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (34076) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (34076) BLE_CFG: be 11 08 a5 37 61 eb ed [0m
+[0;32mI (34096) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (34096) WEX_PORT: Sent WeXCube response: len=8, data=0xBE...[0m
+[0;32mI (34476) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (34476) BLE_CFG: be 11 08 a1 06 01 eb ed [0m
+[0;32mI (34486) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (34486) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (34496) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (34496) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (34506) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (34526) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (34526) WEX_STORAGE: 所有参数已写入NVS完成[0m
+[0;32mI (34556) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (34556) BLE_CFG: be 11 08 a1 06 00 eb ed [0m
+[0;32mI (34566) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (34566) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (34566) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (34576) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (34586) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (34596) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (34606) WEX_STORAGE: 所有参数已写入NVS完成[0m
+[0;32mI (34636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (34636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (34636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (34656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (34656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (35636) BAT: 总线电压=3.857 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (35636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (35636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (35646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (35656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (36636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (36636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (36636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (36656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (36656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (37636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (37636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (37636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (37656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (37656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (38636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (38636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (38636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (38656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (38656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (39636) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (39636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (39636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (39656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (39656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (40636) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (40636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (40636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (40646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (40656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (41636) BAT: 总线电压=3.857 V | 当前电流=0.004700 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (41636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (41636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (41656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (41656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (42356) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (42356) BLE_CFG: be 11 08 a1 06 01 eb ed [0m
+[0;32mI (42366) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (42366) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (42366) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (42376) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (42386) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (42396) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (42406) WEX_STORAGE: 所有参数已写入NVS完成[0m
+[0;32mI (42436) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (42436) BLE_CFG: be 11 08 a1 06 00 eb ed [0m
+[0;32mI (42446) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (42446) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (42446) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (42456) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (42466) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (42476) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (42486) WEX_STORAGE: 所有参数已写入NVS完成[0m
+[0;32mI (42636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (42636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (42636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (42646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (42656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (42796) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (42796) BLE_CFG: be 11 08 a1 06 01 eb ed [0m
+[0;32mI (42806) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (42806) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (42806) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (42816) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (42826) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (42836) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (42846) WEX_STORAGE: 所有参数已写入NVS完成[0m
+[0;32mI (42876) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 8, value :[0m
+[0;32mI (42876) BLE_CFG: be 11 08 a1 06 00 eb ed [0m
+[0;32mI (42886) WEX_EVENT: 控件6按下,全部存储到nvs中[0m
+[0;32mI (42886) WEX_STORAGE: 保存数据到NVS...[0m
+[0;32mI (42886) BLE_NVS_NAME: Write total battery capacity success: 2222 mAh (synced to char)[0m
+[0;32mI (42896) BLE_NVS_NAME: Write charging voltage success: 66 V (synced to char)[0m
+[0;32mI (42906) BLE_NVS_NAME: Write discharging voltage success: 66 mV (synced to BLE char)[0m
+[0;32mI (42916) BLE_NVS_NAME: Write remaining battery capacity success: 4548 mAh (synced to BLE char)[0m
+[0;32mI (42926) WEX_STORAGE: 所有参数已写入NVS完成[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (43636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (43636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (43636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (43656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (43656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (44636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (44636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (44636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (44656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (44656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (45636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (45636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (45636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (45656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (45656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (46636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (46636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (46636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (46656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (46656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (47636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (47636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (47636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (47656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (47656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (48636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (48636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (48636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (48656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (48656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (49636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (49636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (49636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (49656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (49656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (50636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (50636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (50636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (50646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (50656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (51636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (51636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (51636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (51656) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (51656) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (52446) KEY: 【主页面】确认键长按 → 返回列表页[0m
+[0;32mI (52456) LV_TASK: 收到页面切换消息：1[0m
+[0;32mI (52476) SCREEN_SWITCH: 成功切换到testdemo（指针：0x40839098）[0m
+[0;32mI (52496) SCREEN_SWITCH: 按键输入设备已绑定到menu_group[0m
+[0;32mI (52496) LIST: 焦点已设置到第一个列表项，样式已刷新[0m
+[0;32mI (52566) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (52636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (52636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (52636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (52646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (52646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (53026) KEY: 【列表页】下键 → 切换到：电池总容量[0m
+[0;32mI (53376) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (53546) DEMO: spinbox_pages 第1项初始化完成[0m
+[0;32mI (53546) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (53546) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (53556) DEMO: 成功切换到spinbox页：电池总容量（索引：1）[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (53636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (53636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (53636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (53646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (53646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (54596) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+[0;32mI (54636) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (54636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (54636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (54646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (54646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (55636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (55636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (55636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (55646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (55646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (56636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (56636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (56636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (56646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (56646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (57626) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (57626) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (57636) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (57636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (57646) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (57696) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (57696) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (58026) KEY: 【列表页】下键 → 切换到：电池总容量[0m
+[0;32mI (58296) KEY: 【列表页】下键 → 切换到：充满电压[0m
+[0;32mI (58636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (58636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (58636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (58646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (58646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (58736) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (58906) DEMO: spinbox_pages 第2项初始化完成[0m
+[0;32mI (58906) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (58916) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (58916) DEMO: 成功切换到spinbox页：充满电压（索引：2）[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (59636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (59636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (59636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (59646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (59646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (60156) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+[0;32mI (60636) BAT: 总线电压=3.849 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (60636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (60636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (60646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (60646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (60746) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (60746) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (61136) KEY: 【列表页】下键 → 切换到：电池总容量[0m
+[0;32mI (61406) KEY: 【列表页】下键 → 切换到：充满电压[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (61636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (61636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (61636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (61646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (61646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (61686) KEY: 【列表页】下键 → 切换到：放空电压[0m
+[0;32mI (62086) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (62256) DEMO: spinbox_pages 第3项初始化完成[0m
+[0;32mI (62256) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (62266) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (62266) DEMO: 成功切换到spinbox页：放空电压（索引：3）[0m
+[0;32mI (62636) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (62636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (62636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (62646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (62646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (63636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (63636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (63636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (63646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (63646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (63866) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+[0;32mI (64456) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (64456) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (64636) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (64636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (64636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (64646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (64646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (64806) KEY: 【列表页】下键 → 切换到：电池总容量[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (65636) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (65636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (65636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (65646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (65646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (66476) KEY: 【列表页】上键 → 切换到：设置[0m
+[0;32mI (66636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (66636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (66636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (66646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (66646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (66906) KEY: 【列表页】上键 → 切换到：低容量报警[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (67636) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (67636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (67636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (67646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (67646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (67666) KEY: 【列表页】上键 → 切换到：剩余容量[0m
+[0;32mI (68426) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (68596) DEMO: spinbox_pages 第4项初始化完成[0m
+[0;32mI (68596) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (68606) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (68606) DEMO: 成功切换到spinbox页：剩余容量（索引：4）[0m
+[0;32mI (68636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (68636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (68646) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (68666) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (68676) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (69636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (69636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (69646) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;33mW (69646) WEX_PORT: Invalid send data (len=4 < 6)[0m
+[0;33mW (69666) WEX_PORT: Invalid send data (len=2 < 6)[0m
+[0;32mI (70086) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+[0;32mI (70636) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (70636) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (70636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (70646) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (70646) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (70706) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (70706) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (71636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (71636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (71646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (71646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (71656) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (71876) KEY: 【列表页】上键 → 切换到：低容量报警[0m
+[0;32mI (72636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (72636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (72646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (72646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (72666) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (72676) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (72846) DEMO: spinbox_pages 第5项初始化完成[0m
+[0;32mI (72846) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (72856) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (72856) DEMO: 成功切换到spinbox页：低容量报警（索引：5）[0m
+[0;32mI (73456) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (73636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (73636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (73646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (73646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (73666) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (74046) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (74046) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (74636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (74636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (74646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (74646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (74666) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (75636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (75636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (75646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (75646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (75666) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (76636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (76636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (76646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (76646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (76666) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (77636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (77636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (77646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (77646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (77666) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (78636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (78636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (78646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (78646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (78666) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (79636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (79636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (79646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (79646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (79666) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (80636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (80636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (80646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (80646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (80666) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1111Ah, 充电电压=5.0V, 放空电压=3.3V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (81636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (81636) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (81646) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (81646) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (81666) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (1666) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;32mI (1676) main_task: Returned from app_main()[0m
+[0;32mI (1706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (2706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=4548Ah, 低容量报警=1101Ah
+[0;32mI (3706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (4306) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (4306) BLE_CFG: 4b a8 d5 17 1b 60 [0m
+[0;32mI (4316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (4316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (4706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (4856) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (5176) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (5176) BLE_CFG: 01 00 [0m
+[0;32mI (5226) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (5226) BLE_CFG: 00 [0m
+[0;33mW (5226) WEX_PUSH: Invalid data, skip (len=1, first=0x00)[0m
+[0;32mI (5236) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 32,latency = 0, timeout = 400[0m
+[0;32mI (5306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (5306) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (5316) WEX_CONN: Processed 0x81, send ConnectAck (0x01)[0m
+[0;32mI (5316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (5326) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (5326) BLE_NVS_NAME: Read total battery capacity from NVS: 2222 mAh[0m
+[0;32mI (5336) BLE_NVS_NAME: Read charging voltage from NVS: 66 V[0m
+[0;32mI (5346) BLE_NVS_NAME: Read name from NVS: a[0m
+[0;32mI (5346) WEX_INIT: 初始化加载完成[0m
+[0;32mI (5356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (5356) WEX_PORT: Sent WeXCube response: len=20, data=0xBE...[0m
+[0;32mI (5376) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (5376) WEX_PORT: Sent WeXCube response: len=20, data=0xEB...[0m
+[0;32mI (5386) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (5386) WEX_PORT: Sent WeXCube response: len=12, data=0x30...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (5706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (6306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (6306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (6316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (6316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (6706) BAT: 总线电压=3.857 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (7306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (7306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (7316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (7316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (7706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (8306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (8306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (8316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (8316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (8706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (9306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (9306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (9316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (9316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (9706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (10306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (10306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (10316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (10316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (10706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (11306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (11306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (11316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (11316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (11706) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (12306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (12306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (12316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (12316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (12706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (13306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (13306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (13316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (13316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (13706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (14306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (14306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (14316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (14316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (14706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (15306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (15306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (15316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (15316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (15706) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (16306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (16306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (16316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (16316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (16706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (17306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (17306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (17316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (17316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (17706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (18306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (18306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (18316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (18316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (18706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (19306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (19306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (19316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (19316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (19706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (20306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (20306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (20316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (20316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (20706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (21306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (21306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (21316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (21316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (21706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (22306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (22306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (22316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (22316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (22706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (23306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (23306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (23316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (23316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (23706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (24306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (24306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (24316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (24316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (24706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (25306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (25306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (25316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (25316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (25706) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (26306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (26306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (26316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (26316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (26706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (27306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (27306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (27316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (27316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (27706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (28306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (28306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (28316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (28316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (28706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (29306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (29306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (29316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (29316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (29706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (30306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (30306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (30316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (30316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (30706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (31306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (31306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (31316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (31316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (31706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (32306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (32306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (32316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (32316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (32706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (33306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (33306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (33316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (33316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (33706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (34306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (34306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (34316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (34316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (34706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (35306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (35306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (35316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (35316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (35706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (36306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (36306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (36316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (36316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (36706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (37306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (37306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (37316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (37316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (37706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (38306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (38306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (38316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (38316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (38706) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (39306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (39306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (39316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (39316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (39706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (40306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (40306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (40316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (40316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (40706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (41306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (41306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (41316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (41316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (41706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (42306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (42306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (42316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (42316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (42706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (43306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (43306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (43316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (43316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (43706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (44306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (44306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (44316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (44316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (44706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (45306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (45306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (45316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (45316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (45706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (46306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (46306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (46316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (46316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (46706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (47346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (47346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (47356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (47356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (47706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (48306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (48306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (48316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (48316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (48706) BAT: 总线电压=3.849 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (49306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (49306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (49316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (49316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (49706) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (50306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (50306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (50316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (50316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (50706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (51306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (51306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (51316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (51316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (51706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (52306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (52306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (52316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (52316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (52706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (53306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (53306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (53316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (53316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (53706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (54306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (54306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (54316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (54316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (54706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (55306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (55306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (55316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (55316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (55706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (56306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (56306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (56316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (56316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (56706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (57306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (57306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (57316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (57316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (57706) BAT: 总线电压=3.853 V | 当前电流=0.005200 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (58306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (58306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (58316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (58316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (58706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (59306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (59306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (59316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (59316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (59706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (60306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (60306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (60316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (60316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (60706) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (61306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (61306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (61316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (61316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (61706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (62306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (62306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (62316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (62316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (62706) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (63306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (63306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (63316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (63316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (63706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (64346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (64346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (64356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (64356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (64706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (65346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (65346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (65356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (65356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (65706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (66306) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (66306) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (66316) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (66316) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (66706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (67346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (67346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (67356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (67356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (67706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (68346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (68346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (68356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (68356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (68706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (69346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (69346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (69356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (69356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (69706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (70346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (70346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (70356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (70356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (70706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (71346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (71346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (71356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (71356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (71706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (72346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (72346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (72356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (72356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (72706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (73346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (73346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (73356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (73356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (73706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (74346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (74346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (74356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (74356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (74706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (75346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (75346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (75356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (75356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (75706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (76346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (76346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (76356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (76356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (76706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (77346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (77346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (77356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (77356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (77706) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (78346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (78346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (78356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (78356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (78706) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (79346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (79346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (79356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (79356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (79706) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (80126) KEY: 【主页面】确认键长按 → 返回列表页[0m
+[0;32mI (80136) LV_TASK: 收到页面切换消息：1[0m
+[0;32mI (80156) SCREEN_SWITCH: 成功切换到testdemo（指针：0x4083838c）[0m
+[0;32mI (80176) SCREEN_SWITCH: 按键输入设备已绑定到menu_group[0m
+[0;32mI (80176) LIST: 焦点已设置到第一个列表项，样式已刷新[0m
+[0;32mI (80246) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+[0;32mI (80346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (80346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;33mW (80356) WEX_PORT: Invalid send data (len=4 < 6)[0m
+[0;33mW (80366) WEX_PORT: Invalid send data (len=2 < 6)[0m
+[0;32mI (80706) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (81226) KEY: 【列表页】下键 → 切换到：电池总容量[0m
+[0;32mI (81346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (81346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (81356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (81356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (81576) KEY: 【列表页】确认键短按 → 进入选中列表项[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (81706) DEMO: spinbox_pages 第1项初始化完成[0m
+[0;32mI (81706) DEMO: spinbox页面按钮事件初始化完成[0m
+[0;32mI (81716) BAT: 总线电压=3.849 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (81716) SPINBOX: 输入组已绑定按键设备，焦点初始在spinbox[0m
+[0;32mI (81726) DEMO: 成功切换到spinbox页：电池总容量（索引：1）[0m
+[0;32mI (82346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (82346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (82356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (82356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (82716) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (83346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (83346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (83356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (83356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (83716) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (84346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (84346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (84356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (84356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (84366) KEY: 【spinbox页】上键 → 数值+1，当前：0[0m
+[0;32mI (84716) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (85276) KEY: 【spinbox页】返回键 → 焦点切换到退出按钮[0m
+[0;32mI (85346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (85346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (85356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (85356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (85546) KEY: 【spinbox页】返回键 → 焦点切换到确认按钮[0m
+电池总容量=2222Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (85726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (86306) KEY: 【spinbox页】确认键短按 → 触发按钮点击[0m
+[0;32mI (86306) SPINBOX: 保存电池总容量：1Ah[0m
+[0;32mI (86316) BLE_NVS_NAME: Write total battery capacity success: 1 mAh (synced to char)[0m
+[0;32mI (86316) SPINBOX: 按钮点击，阻断按键事件，返回列表页[0m
+[0;32mI (86346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (86346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (86386) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (86386) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (86726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (87346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (87346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (87356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (87356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (87726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (88346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (88346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (88356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (88356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (88726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (89346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (89346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (89356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (89356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (89726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (90346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (90346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (90356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (90356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (90726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (91346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (91346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (91356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (91356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (91726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (92346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (92346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (92356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (92356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (92726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (93346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (93346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (93356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (93356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (93726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (94346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (94346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (94356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (94356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (94726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (95346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (95346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (95356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (95356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (95726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (96346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (96346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (96356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (96356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (96726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (97346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (97346) BLE_CFG: be 11 06 84 eb ed [0m
+[0;32mI (97356) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (97356) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (97726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (98726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (99726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (100346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (100346) BLE_CFG: be 11 06 82 eb ed [0m
+[0;32mI (100726) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (100786) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (100946) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 32,latency = 0, timeout = 400[0m
+[0;33mW (101466) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (101466) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (101476) BLE_CFG: advertising start successfully[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (101726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (102726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (103726) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (104726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (105726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (106726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (107726) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (108726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (109726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (110726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (111726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (112726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (113726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (114726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (115726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (116726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (117726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (118726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (119726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (120726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (121726) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (122726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (123726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (124726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (125726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (126726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (127726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (128726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (129726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (130726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (131726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (132726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (133726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (134726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (135726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (136726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (137726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (138726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (139726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (140726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (141726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (142726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (143726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (144726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (145726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (146726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (147726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (148726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (149726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (150726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (151726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (152726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (153726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (154726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (155726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (156726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (157726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (158726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (159726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (160726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (161726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (162726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (163726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (164726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (165726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (166726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (167726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (168726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (169726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (170726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (171726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (172726) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (173726) BAT: 总线电压=3.853 V | 当前电流=0.004800 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (174726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (175726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (176726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (177726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (178726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (179726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (180726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (181726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (182726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (183726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (184726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (185726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (186726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (187726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (188726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (189726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (190726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (191726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (192726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (193726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (194726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (195726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (196726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (197726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (198726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (199726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (200726) BAT: 总线电压=3.849 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (201726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (202726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (203726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (204726) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (205726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (206726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (207726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (208726) BAT: 总线电压=3.853 V | 当前电流=0.005300 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (209726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (210726) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (211726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (212726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (213726) BAT: 总线电压=3.849 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (214726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (215726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (216726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (217726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (218726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (219726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (220726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (221726) BAT: 总线电压=3.849 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (222726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (223726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (224726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (225726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (226726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (227726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (228726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (229726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (230726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (231726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (232726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (233726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (234726) BAT: 总线电压=3.853 V | 当前电流=0.005300 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (235726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (236726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (237726) BAT: 总线电压=3.853 V | 当前电流=0.004700 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (238726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (239726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (240726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (241726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (242726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (243726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (244726) BAT: 总线电压=3.857 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (245726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (246726) BAT: 总线电压=3.849 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (247726) BAT: 总线电压=3.853 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (248726) BAT: 总线电压=3.857 V | 当前电流=0.005100 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (249726) BAT: 总线电压=3.853 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+[0;32mI (250726) BAT: 总线电压=3.857 V | 当前电流=0.005000 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m
+电池总容量=1Ah, 充电电压=6.6V, 放空电压=6.6V, 剩余电池容量=1101Ah, 低容量报警=1101Ah
+[0;32mI (251726) BAT: 总线电压=3.853 V | 当前电流=0.004900 A | 功率=0.020 W | 剩余容量=700.0 mAh (100.0%)[0m

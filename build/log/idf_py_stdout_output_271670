@@ -1,0 +1,62 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ble_app.c.obj
+/home/dawn/esp32/ble/main/ble_app.c: In function 'gatts_profile_event_handler':
+/home/dawn/esp32/ble/main/ble_app.c:438:96: warning: passing argument 2 of 'ble_nvs_total_batt_cap_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  438 |                         esp_err_t err = ble_nvs_total_batt_cap_write(sv1_char1_total_batt_cap, sv1_char1_value);
+      |                                                                                                ^~~~~~~~~~~~~~~
+      |                                                                                                |
+      |                                                                                                char *
+In file included from /home/dawn/esp32/ble/main/ble_app.c:18:
+/home/dawn/esp32/ble/main/nvs.h:23:73: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   23 | esp_err_t ble_nvs_total_batt_cap_write(uint32_t new_capacity, uint32_t *char_value) ;
+      |                                                               ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/ble_app.c:455:96: warning: passing argument 2 of 'ble_nvs_charging_vol_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  455 |                             esp_err_t err = ble_nvs_charging_vol_write(sv1_char2_charging_vol, sv1_char2_value);
+      |                                                                                                ^~~~~~~~~~~~~~~
+      |                                                                                                |
+      |                                                                                                char *
+/home/dawn/esp32/ble/main/nvs.h:27:66: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   27 | esp_err_t ble_nvs_charging_vol_write(uint32_t new_vol, uint32_t *char_value);
+      |                                                        ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/ble_app.c:472:98: warning: passing argument 2 of 'ble_nvs_discharging_vol_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  472 |                         esp_err_t err = ble_nvs_discharging_vol_write(sv1_char3_discharging_vol, sv1_char3_value);
+      |                                                                                                  ^~~~~~~~~~~~~~~
+      |                                                                                                  |
+      |                                                                                                  char *
+/home/dawn/esp32/ble/main/nvs.h:43:69: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   43 | esp_err_t ble_nvs_discharging_vol_write(uint32_t new_vol, uint32_t *char_value);
+      |                                                           ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/ble_app.c:489:94: warning: passing argument 2 of 'ble_nvs_remaining_cap_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  489 |                         esp_err_t err = ble_nvs_remaining_cap_write(sv1_char4_remaining_cap, sv1_char4_value);
+      |                                                                                              ^~~~~~~~~~~~~~~
+      |                                                                                              |
+      |                                                                                              char *
+/home/dawn/esp32/ble/main/nvs.h:39:72: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   39 | esp_err_t ble_nvs_remaining_cap_write(uint32_t new_capacity, uint32_t *char_value);
+      |                                                              ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/ble_app.c:514:94: warning: passing argument 2 of 'ble_nvs_low_cap_alert_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  514 |                         esp_err_t err = ble_nvs_low_cap_alert_write(sv1_char6_low_cap_alert, sv1_char6_value);
+      |                                                                                              ^~~~~~~~~~~~~~~
+      |                                                                                              |
+      |                                                                                              char *
+/home/dawn/esp32/ble/main/nvs.h:47:69: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   47 | esp_err_t ble_nvs_low_cap_alert_write(uint32_t new_alert, uint32_t *char_value);
+      |                                                           ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/ble_app.c: In function 'ble_cfg_net_init':
+/home/dawn/esp32/ble/main/ble_app.c:666:15: warning: unused variable 'ret' [-Wunused-variable]
+  666 |     esp_err_t ret;
+      |               ^~~
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable main.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c6 image...
+MMU page size not specified, set to 64 KB
+Merged 1 ELF section
+Successfully created esp32c6 image.
+Generated /home/dawn/esp32/ble/build/main.bin
+[7/7] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x128ba0 bytes. Smallest app partition is 0x200000 bytes. 0xd7460 bytes (42%) free.

@@ -1,0 +1,574 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+In file included from /home/dawn/esp32/ble/main/main.c:24:
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:27: warning: "LV_COLOR_DEPTH" redefined
+   27 | #define LV_COLOR_DEPTH 16
+      | 
+In file included from /home/dawn/esp32/ble/components/lvgl/src/misc/lv_log.h:16,
+                 from /home/dawn/esp32/ble/components/lvgl/lvgl.h:25,
+                 from /home/dawn/esp32/ble/main/lv_port.h:1,
+                 from /home/dawn/esp32/ble/main/main.c:19:
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:67: note: this is the location of the previous definition
+   67 |         #define LV_COLOR_DEPTH CONFIG_LV_COLOR_DEPTH
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:30: warning: "LV_COLOR_16_SWAP" redefined
+   30 | #define LV_COLOR_16_SWAP 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:76: note: this is the location of the previous definition
+   76 |         #define LV_COLOR_16_SWAP CONFIG_LV_COLOR_16_SWAP
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:39: warning: "LV_COLOR_MIX_ROUND_OFS" redefined
+   39 | #define LV_COLOR_MIX_ROUND_OFS 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:97: note: this is the location of the previous definition
+   97 |         #define LV_COLOR_MIX_ROUND_OFS CONFIG_LV_COLOR_MIX_ROUND_OFS
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:42: warning: "LV_COLOR_CHROMA_KEY" redefined
+   42 | #define LV_COLOR_CHROMA_KEY lv_color_hex(0x00ff00)         /*pure green*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:106: note: this is the location of the previous definition
+  106 |         #define LV_COLOR_CHROMA_KEY CONFIG_LV_COLOR_CHROMA_KEY
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:49: warning: "LV_MEM_CUSTOM" redefined
+   49 | #define LV_MEM_CUSTOM 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:119: note: this is the location of the previous definition
+  119 |         #define LV_MEM_CUSTOM CONFIG_LV_MEM_CUSTOM
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:71: warning: "LV_MEM_BUF_MAX_NUM" redefined
+   71 | #define LV_MEM_BUF_MAX_NUM 16
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:195: note: this is the location of the previous definition
+  195 |         #define LV_MEM_BUF_MAX_NUM CONFIG_LV_MEM_BUF_MAX_NUM
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:81: warning: "LV_DISP_DEF_REFR_PERIOD" redefined
+   81 | #define LV_DISP_DEF_REFR_PERIOD 30      /*[ms]*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:217: note: this is the location of the previous definition
+  217 |         #define LV_DISP_DEF_REFR_PERIOD CONFIG_LV_DISP_DEF_REFR_PERIOD
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:84: warning: "LV_INDEV_DEF_READ_PERIOD" redefined
+   84 | #define LV_INDEV_DEF_READ_PERIOD 30     /*[ms]*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:226: note: this is the location of the previous definition
+  226 |         #define LV_INDEV_DEF_READ_PERIOD CONFIG_LV_INDEV_DEF_READ_PERIOD
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:99: warning: "LV_DPI_DEF" redefined
+   99 | #define LV_DPI_DEF 130     /*[px/inch]*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:265: note: this is the location of the previous definition
+  265 |         #define LV_DPI_DEF CONFIG_LV_DPI_DEF
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:111: warning: "LV_DRAW_COMPLEX" redefined
+  111 | #define LV_DRAW_COMPLEX 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:284: note: this is the location of the previous definition
+  284 |             #define LV_DRAW_COMPLEX CONFIG_LV_DRAW_COMPLEX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:117: warning: "LV_SHADOW_CACHE_SIZE" redefined
+  117 |     #define LV_SHADOW_CACHE_SIZE 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:299: note: this is the location of the previous definition
+  299 |             #define LV_SHADOW_CACHE_SIZE CONFIG_LV_SHADOW_CACHE_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:123: warning: "LV_CIRCLE_CACHE_SIZE" redefined
+  123 |     #define LV_CIRCLE_CACHE_SIZE 4
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:311: note: this is the location of the previous definition
+  311 |             #define LV_CIRCLE_CACHE_SIZE CONFIG_LV_CIRCLE_CACHE_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:139: warning: "LV_LAYER_SIMPLE_BUF_SIZE" redefined
+  139 | #define LV_LAYER_SIMPLE_BUF_SIZE          (24 * 1024)
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:333: note: this is the location of the previous definition
+  333 |         #define LV_LAYER_SIMPLE_BUF_SIZE CONFIG_LV_LAYER_SIMPLE_BUF_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:147: warning: "LV_IMG_CACHE_DEF_SIZE" redefined
+  147 | #define LV_IMG_CACHE_DEF_SIZE 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:353: note: this is the location of the previous definition
+  353 |         #define LV_IMG_CACHE_DEF_SIZE CONFIG_LV_IMG_CACHE_DEF_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:151: warning: "LV_GRADIENT_MAX_STOPS" redefined
+  151 | #define LV_GRADIENT_MAX_STOPS 2
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:363: note: this is the location of the previous definition
+  363 |         #define LV_GRADIENT_MAX_STOPS CONFIG_LV_GRADIENT_MAX_STOPS
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:158: warning: "LV_GRAD_CACHE_DEF_SIZE" redefined
+  158 | #define LV_GRAD_CACHE_DEF_SIZE 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:376: note: this is the location of the previous definition
+  376 |         #define LV_GRAD_CACHE_DEF_SIZE CONFIG_LV_GRAD_CACHE_DEF_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:173: warning: "LV_DISP_ROT_MAX_BUF" redefined
+  173 | #define LV_DISP_ROT_MAX_BUF (10*1024)
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:409: note: this is the location of the previous definition
+  409 |         #define LV_DISP_ROT_MAX_BUF CONFIG_LV_DISP_ROT_MAX_BUF
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:267: warning: "LV_USE_ASSERT_NULL" redefined
+  267 | #define LV_USE_ASSERT_NULL          1   /*Check if the parameter is NULL. (Very fast, recommended)*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:692: note: this is the location of the previous definition
+  692 |             #define LV_USE_ASSERT_NULL CONFIG_LV_USE_ASSERT_NULL
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:268: warning: "LV_USE_ASSERT_MALLOC" redefined
+  268 | #define LV_USE_ASSERT_MALLOC        1   /*Checks is the memory is successfully allocated or no. (Very fast, recommended)*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:703: note: this is the location of the previous definition
+  703 |             #define LV_USE_ASSERT_MALLOC CONFIG_LV_USE_ASSERT_MALLOC
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:274: warning: "LV_ASSERT_HANDLER_INCLUDE" redefined
+  274 | #define LV_ASSERT_HANDLER_INCLUDE <stdint.h>
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:736: note: this is the location of the previous definition
+  736 |         #define LV_ASSERT_HANDLER_INCLUDE CONFIG_LV_ASSERT_HANDLER_INCLUDE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:307: warning: "LV_USE_USER_DATA" redefined
+  307 | #define LV_USE_USER_DATA 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:842: note: this is the location of the previous definition
+  842 |             #define LV_USE_USER_DATA CONFIG_LV_USE_USER_DATA
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:333: warning: "LV_ATTRIBUTE_MEM_ALIGN_SIZE" redefined
+  333 | #define LV_ATTRIBUTE_MEM_ALIGN_SIZE 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:914: note: this is the location of the previous definition
+  914 |             #define LV_ATTRIBUTE_MEM_ALIGN_SIZE CONFIG_LV_ATTRIBUTE_MEM_ALIGN_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:364: warning: "LV_FONT_MONTSERRAT_8" redefined
+  364 | #define LV_FONT_MONTSERRAT_8  1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:998: note: this is the location of the previous definition
+  998 |         #define LV_FONT_MONTSERRAT_8  0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:365: warning: "LV_FONT_MONTSERRAT_10" redefined
+  365 | #define LV_FONT_MONTSERRAT_10 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1005: note: this is the location of the previous definition
+ 1005 |         #define LV_FONT_MONTSERRAT_10 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:366: warning: "LV_FONT_MONTSERRAT_12" redefined
+  366 | #define LV_FONT_MONTSERRAT_12 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1012: note: this is the location of the previous definition
+ 1012 |         #define LV_FONT_MONTSERRAT_12 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:367: warning: "LV_FONT_MONTSERRAT_14" redefined
+  367 | #define LV_FONT_MONTSERRAT_14 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1018: note: this is the location of the previous definition
+ 1018 |             #define LV_FONT_MONTSERRAT_14 CONFIG_LV_FONT_MONTSERRAT_14
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:375: warning: "LV_FONT_MONTSERRAT_30" redefined
+  375 | #define LV_FONT_MONTSERRAT_30 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1079: note: this is the location of the previous definition
+ 1079 |         #define LV_FONT_MONTSERRAT_30 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:376: warning: "LV_FONT_MONTSERRAT_32" redefined
+  376 | #define LV_FONT_MONTSERRAT_32 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1086: note: this is the location of the previous definition
+ 1086 |         #define LV_FONT_MONTSERRAT_32 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:377: warning: "LV_FONT_MONTSERRAT_34" redefined
+  377 | #define LV_FONT_MONTSERRAT_34 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1093: note: this is the location of the previous definition
+ 1093 |         #define LV_FONT_MONTSERRAT_34 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:378: warning: "LV_FONT_MONTSERRAT_36" redefined
+  378 | #define LV_FONT_MONTSERRAT_36 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1100: note: this is the location of the previous definition
+ 1100 |         #define LV_FONT_MONTSERRAT_36 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:379: warning: "LV_FONT_MONTSERRAT_38" redefined
+  379 | #define LV_FONT_MONTSERRAT_38 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1107: note: this is the location of the previous definition
+ 1107 |         #define LV_FONT_MONTSERRAT_38 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:380: warning: "LV_FONT_MONTSERRAT_40" redefined
+  380 | #define LV_FONT_MONTSERRAT_40 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1114: note: this is the location of the previous definition
+ 1114 |         #define LV_FONT_MONTSERRAT_40 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:381: warning: "LV_FONT_MONTSERRAT_42" redefined
+  381 | #define LV_FONT_MONTSERRAT_42 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1121: note: this is the location of the previous definition
+ 1121 |         #define LV_FONT_MONTSERRAT_42 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:382: warning: "LV_FONT_MONTSERRAT_44" redefined
+  382 | #define LV_FONT_MONTSERRAT_44 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1128: note: this is the location of the previous definition
+ 1128 |         #define LV_FONT_MONTSERRAT_44 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:383: warning: "LV_FONT_MONTSERRAT_46" redefined
+  383 | #define LV_FONT_MONTSERRAT_46 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1135: note: this is the location of the previous definition
+ 1135 |         #define LV_FONT_MONTSERRAT_46 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:384: warning: "LV_FONT_MONTSERRAT_48" redefined
+  384 | #define LV_FONT_MONTSERRAT_48 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1142: note: this is the location of the previous definition
+ 1142 |         #define LV_FONT_MONTSERRAT_48 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:402: warning: "LV_FONT_DEFAULT" redefined
+  402 | #define LV_FONT_DEFAULT &lv_font_montserrat_14
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1206: note: this is the location of the previous definition
+ 1206 |         #define LV_FONT_DEFAULT CONFIG_LV_FONT_DEFAULT
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:420: warning: "LV_USE_FONT_PLACEHOLDER" redefined
+  420 | #define LV_USE_FONT_PLACEHOLDER 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1255: note: this is the location of the previous definition
+ 1255 |             #define LV_USE_FONT_PLACEHOLDER CONFIG_LV_USE_FONT_PLACEHOLDER
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:432: warning: "LV_TXT_ENC" redefined
+  432 | #define LV_TXT_ENC LV_TXT_ENC_UTF8
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1276: note: this is the location of the previous definition
+ 1276 |         #define LV_TXT_ENC CONFIG_LV_TXT_ENC
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:435: warning: "LV_TXT_BREAK_CHARS" redefined
+  435 | #define LV_TXT_BREAK_CHARS " ,.;:-_"
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1285: note: this is the location of the previous definition
+ 1285 |         #define LV_TXT_BREAK_CHARS CONFIG_LV_TXT_BREAK_CHARS
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:439: warning: "LV_TXT_LINE_BREAK_LONG_LEN" redefined
+  439 | #define LV_TXT_LINE_BREAK_LONG_LEN 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1295: note: this is the location of the previous definition
+ 1295 |         #define LV_TXT_LINE_BREAK_LONG_LEN CONFIG_LV_TXT_LINE_BREAK_LONG_LEN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:450: warning: "LV_TXT_COLOR_CMD" redefined
+  450 | #define LV_TXT_COLOR_CMD "#"
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1324: note: this is the location of the previous definition
+ 1324 |         #define LV_TXT_COLOR_CMD CONFIG_LV_TXT_COLOR_CMD
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:474: warning: "LV_USE_ARC" redefined
+  474 | #define LV_USE_ARC        1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1373: note: this is the location of the previous definition
+ 1373 |             #define LV_USE_ARC CONFIG_LV_USE_ARC
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:476: warning: "LV_USE_BAR" redefined
+  476 | #define LV_USE_BAR        1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1385: note: this is the location of the previous definition
+ 1385 |             #define LV_USE_BAR CONFIG_LV_USE_BAR
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:478: warning: "LV_USE_BTN" redefined
+  478 | #define LV_USE_BTN        1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1397: note: this is the location of the previous definition
+ 1397 |             #define LV_USE_BTN CONFIG_LV_USE_BTN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:480: warning: "LV_USE_BTNMATRIX" redefined
+  480 | #define LV_USE_BTNMATRIX  1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1409: note: this is the location of the previous definition
+ 1409 |             #define LV_USE_BTNMATRIX CONFIG_LV_USE_BTNMATRIX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:482: warning: "LV_USE_CANVAS" redefined
+  482 | #define LV_USE_CANVAS     1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1421: note: this is the location of the previous definition
+ 1421 |             #define LV_USE_CANVAS CONFIG_LV_USE_CANVAS
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:484: warning: "LV_USE_CHECKBOX" redefined
+  484 | #define LV_USE_CHECKBOX   1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1433: note: this is the location of the previous definition
+ 1433 |             #define LV_USE_CHECKBOX CONFIG_LV_USE_CHECKBOX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:486: warning: "LV_USE_DROPDOWN" redefined
+  486 | #define LV_USE_DROPDOWN   1   /*Requires: lv_label*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1445: note: this is the location of the previous definition
+ 1445 |             #define LV_USE_DROPDOWN CONFIG_LV_USE_DROPDOWN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:488: warning: "LV_USE_IMG" redefined
+  488 | #define LV_USE_IMG        1   /*Requires: lv_label*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1457: note: this is the location of the previous definition
+ 1457 |             #define LV_USE_IMG CONFIG_LV_USE_IMG
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:490: warning: "LV_USE_LABEL" redefined
+  490 | #define LV_USE_LABEL      1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1469: note: this is the location of the previous definition
+ 1469 |             #define LV_USE_LABEL CONFIG_LV_USE_LABEL
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:492: warning: "LV_LABEL_TEXT_SELECTION" redefined
+  492 |     #define LV_LABEL_TEXT_SELECTION 1 /*Enable selecting text of the label*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1481: note: this is the location of the previous definition
+ 1481 |                 #define LV_LABEL_TEXT_SELECTION CONFIG_LV_LABEL_TEXT_SELECTION
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:493: warning: "LV_LABEL_LONG_TXT_HINT" redefined
+  493 |     #define LV_LABEL_LONG_TXT_HINT 1  /*Store some extra info in labels to speed up drawing of very long texts*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1492: note: this is the location of the previous definition
+ 1492 |                 #define LV_LABEL_LONG_TXT_HINT CONFIG_LV_LABEL_LONG_TXT_HINT
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:496: warning: "LV_USE_LINE" redefined
+  496 | #define LV_USE_LINE       1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1505: note: this is the location of the previous definition
+ 1505 |             #define LV_USE_LINE CONFIG_LV_USE_LINE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:498: warning: "LV_USE_ROLLER" redefined
+  498 | #define LV_USE_ROLLER     1   /*Requires: lv_label*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1517: note: this is the location of the previous definition
+ 1517 |             #define LV_USE_ROLLER CONFIG_LV_USE_ROLLER
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:500: warning: "LV_ROLLER_INF_PAGES" redefined
+  500 |     #define LV_ROLLER_INF_PAGES 7 /*Number of extra "pages" when the roller is infinite*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1528: note: this is the location of the previous definition
+ 1528 |             #define LV_ROLLER_INF_PAGES CONFIG_LV_ROLLER_INF_PAGES
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:503: warning: "LV_USE_SLIDER" redefined
+  503 | #define LV_USE_SLIDER     1   /*Requires: lv_bar*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1538: note: this is the location of the previous definition
+ 1538 |             #define LV_USE_SLIDER CONFIG_LV_USE_SLIDER
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:505: warning: "LV_USE_SWITCH" redefined
+  505 | #define LV_USE_SWITCH     1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1550: note: this is the location of the previous definition
+ 1550 |             #define LV_USE_SWITCH CONFIG_LV_USE_SWITCH
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:507: warning: "LV_USE_TEXTAREA" redefined
+  507 | #define LV_USE_TEXTAREA   1   /*Requires: lv_label*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1562: note: this is the location of the previous definition
+ 1562 |             #define LV_USE_TEXTAREA CONFIG_LV_USE_TEXTAREA
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:509: warning: "LV_TEXTAREA_DEF_PWD_SHOW_TIME" redefined
+  509 |     #define LV_TEXTAREA_DEF_PWD_SHOW_TIME 1500    /*ms*/
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1573: note: this is the location of the previous definition
+ 1573 |             #define LV_TEXTAREA_DEF_PWD_SHOW_TIME CONFIG_LV_TEXTAREA_DEF_PWD_SHOW_TIME
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:512: warning: "LV_USE_TABLE" redefined
+  512 | #define LV_USE_TABLE      1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1583: note: this is the location of the previous definition
+ 1583 |             #define LV_USE_TABLE CONFIG_LV_USE_TABLE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:521: warning: "LV_USE_ANIMIMG" redefined
+  521 | #define LV_USE_ANIMIMG    1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1602: note: this is the location of the previous definition
+ 1602 |             #define LV_USE_ANIMIMG CONFIG_LV_USE_ANIMIMG
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:523: warning: "LV_USE_CALENDAR" redefined
+  523 | #define LV_USE_CALENDAR   1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1614: note: this is the location of the previous definition
+ 1614 |             #define LV_USE_CALENDAR CONFIG_LV_USE_CALENDAR
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:533: warning: "LV_USE_CALENDAR_HEADER_ARROW" redefined
+  533 |     #define LV_USE_CALENDAR_HEADER_ARROW 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1658: note: this is the location of the previous definition
+ 1658 |                 #define LV_USE_CALENDAR_HEADER_ARROW CONFIG_LV_USE_CALENDAR_HEADER_ARROW
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:534: warning: "LV_USE_CALENDAR_HEADER_DROPDOWN" redefined
+  534 |     #define LV_USE_CALENDAR_HEADER_DROPDOWN 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1669: note: this is the location of the previous definition
+ 1669 |                 #define LV_USE_CALENDAR_HEADER_DROPDOWN CONFIG_LV_USE_CALENDAR_HEADER_DROPDOWN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:537: warning: "LV_USE_CHART" redefined
+  537 | #define LV_USE_CHART      1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1682: note: this is the location of the previous definition
+ 1682 |             #define LV_USE_CHART CONFIG_LV_USE_CHART
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:539: warning: "LV_USE_COLORWHEEL" redefined
+  539 | #define LV_USE_COLORWHEEL 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1694: note: this is the location of the previous definition
+ 1694 |             #define LV_USE_COLORWHEEL CONFIG_LV_USE_COLORWHEEL
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:541: warning: "LV_USE_IMGBTN" redefined
+  541 | #define LV_USE_IMGBTN     1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1706: note: this is the location of the previous definition
+ 1706 |             #define LV_USE_IMGBTN CONFIG_LV_USE_IMGBTN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:543: warning: "LV_USE_KEYBOARD" redefined
+  543 | #define LV_USE_KEYBOARD   1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1718: note: this is the location of the previous definition
+ 1718 |             #define LV_USE_KEYBOARD CONFIG_LV_USE_KEYBOARD
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:545: warning: "LV_USE_LED" redefined
+  545 | #define LV_USE_LED        1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1730: note: this is the location of the previous definition
+ 1730 |             #define LV_USE_LED CONFIG_LV_USE_LED
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:547: warning: "LV_USE_LIST" redefined
+  547 | #define LV_USE_LIST       1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1742: note: this is the location of the previous definition
+ 1742 |             #define LV_USE_LIST CONFIG_LV_USE_LIST
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:549: warning: "LV_USE_MENU" redefined
+  549 | #define LV_USE_MENU       1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1754: note: this is the location of the previous definition
+ 1754 |             #define LV_USE_MENU CONFIG_LV_USE_MENU
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:551: warning: "LV_USE_METER" redefined
+  551 | #define LV_USE_METER      1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1766: note: this is the location of the previous definition
+ 1766 |             #define LV_USE_METER CONFIG_LV_USE_METER
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:553: warning: "LV_USE_MSGBOX" redefined
+  553 | #define LV_USE_MSGBOX     1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1778: note: this is the location of the previous definition
+ 1778 |             #define LV_USE_MSGBOX CONFIG_LV_USE_MSGBOX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:555: warning: "LV_USE_SPAN" redefined
+  555 | #define LV_USE_SPAN       1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1790: note: this is the location of the previous definition
+ 1790 |             #define LV_USE_SPAN CONFIG_LV_USE_SPAN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:558: warning: "LV_SPAN_SNIPPET_STACK_SIZE" redefined
+  558 |     #define LV_SPAN_SNIPPET_STACK_SIZE 64
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1802: note: this is the location of the previous definition
+ 1802 |             #define LV_SPAN_SNIPPET_STACK_SIZE CONFIG_LV_SPAN_SNIPPET_STACK_SIZE
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:561: warning: "LV_USE_SPINBOX" redefined
+  561 | #define LV_USE_SPINBOX    1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1812: note: this is the location of the previous definition
+ 1812 |             #define LV_USE_SPINBOX CONFIG_LV_USE_SPINBOX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:563: warning: "LV_USE_SPINNER" redefined
+  563 | #define LV_USE_SPINNER    1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1824: note: this is the location of the previous definition
+ 1824 |             #define LV_USE_SPINNER CONFIG_LV_USE_SPINNER
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:565: warning: "LV_USE_TABVIEW" redefined
+  565 | #define LV_USE_TABVIEW    1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1836: note: this is the location of the previous definition
+ 1836 |             #define LV_USE_TABVIEW CONFIG_LV_USE_TABVIEW
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:567: warning: "LV_USE_TILEVIEW" redefined
+  567 | #define LV_USE_TILEVIEW   1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1848: note: this is the location of the previous definition
+ 1848 |             #define LV_USE_TILEVIEW CONFIG_LV_USE_TILEVIEW
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:569: warning: "LV_USE_WIN" redefined
+  569 | #define LV_USE_WIN        1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1860: note: this is the location of the previous definition
+ 1860 |             #define LV_USE_WIN CONFIG_LV_USE_WIN
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:576: warning: "LV_USE_THEME_DEFAULT" redefined
+  576 | #define LV_USE_THEME_DEFAULT 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1877: note: this is the location of the previous definition
+ 1877 |             #define LV_USE_THEME_DEFAULT CONFIG_LV_USE_THEME_DEFAULT
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:583: warning: "LV_THEME_DEFAULT_GROW" redefined
+  583 |     #define LV_THEME_DEFAULT_GROW 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1900: note: this is the location of the previous definition
+ 1900 |                 #define LV_THEME_DEFAULT_GROW CONFIG_LV_THEME_DEFAULT_GROW
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:586: warning: "LV_THEME_DEFAULT_TRANSITION_TIME" redefined
+  586 |     #define LV_THEME_DEFAULT_TRANSITION_TIME 80
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1912: note: this is the location of the previous definition
+ 1912 |             #define LV_THEME_DEFAULT_TRANSITION_TIME CONFIG_LV_THEME_DEFAULT_TRANSITION_TIME
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:590: warning: "LV_USE_THEME_BASIC" redefined
+  590 | #define LV_USE_THEME_BASIC 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1923: note: this is the location of the previous definition
+ 1923 |             #define LV_USE_THEME_BASIC CONFIG_LV_USE_THEME_BASIC
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:593: warning: "LV_USE_THEME_MONO" redefined
+  593 | #define LV_USE_THEME_MONO 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1938: note: this is the location of the previous definition
+ 1938 |             #define LV_USE_THEME_MONO 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:600: warning: "LV_USE_FLEX" redefined
+  600 | #define LV_USE_FLEX 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1953: note: this is the location of the previous definition
+ 1953 |             #define LV_USE_FLEX CONFIG_LV_USE_FLEX
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:603: warning: "LV_USE_GRID" redefined
+  603 | #define LV_USE_GRID 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:1966: note: this is the location of the previous definition
+ 1966 |             #define LV_USE_GRID CONFIG_LV_USE_GRID
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:691: warning: "LV_USE_SNAPSHOT" redefined
+  691 | #define LV_USE_SNAPSHOT 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:2231: note: this is the location of the previous definition
+ 2231 |         #define LV_USE_SNAPSHOT CONFIG_LV_USE_SNAPSHOT
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:731: warning: "LV_BUILD_EXAMPLES" redefined
+  731 | #define LV_BUILD_EXAMPLES 1
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:2346: note: this is the location of the previous definition
+ 2346 |             #define LV_BUILD_EXAMPLES CONFIG_LV_BUILD_EXAMPLES
+      | 
+/home/dawn/esp32/ble/components/lvgl/lv_conf.h:738: warning: "LV_USE_DEMO_WIDGETS" redefined
+  738 | #define LV_USE_DEMO_WIDGETS 0
+      | 
+/home/dawn/esp32/ble/components/lvgl/src/misc/../lv_conf_internal.h:2362: note: this is the location of the previous definition
+ 2362 |         #define LV_USE_DEMO_WIDGETS CONFIG_LV_USE_DEMO_WIDGETS
+      | 
+In file included from /home/dawn/esp32/ble/main/main.c:21:
+/home/dawn/esp32/ble/components/bsp/st7789_driver.h:26:18: warning: 's_lcd_height' defined but not used [-Wunused-variable]
+   26 | static  uint16_t s_lcd_height = 320;
+      |                  ^~~~~~~~~~~~
+/home/dawn/esp32/ble/components/bsp/st7789_driver.h:25:18: warning: 's_lcd_width' defined but not used [-Wunused-variable]
+   25 | static  uint16_t s_lcd_width = 240;
+      |                  ^~~~~~~~~~~
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable main.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c6 image...
+MMU page size not specified, set to 64 KB
+Merged 1 ELF section
+Successfully created esp32c6 image.
+Generated /home/dawn/esp32/ble/build/main.bin
+[7/7] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x1366c0 bytes. Smallest app partition is 0x200000 bytes. 0xc9940 bytes (39%) free.

@@ -1,0 +1,5 @@
+[1/4] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x12d360 bytes. Smallest app partition is 0x200000 bytes. 0xd2ca0 bytes (41%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.

@@ -1,0 +1,741 @@
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4001a378: [0;33mets_sha_process[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4000f080: [0;33mppResortTxAMPDU[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4000ffff: [0;33mppRxFragmentProc[0m[0m in [0;32mROM[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x4200f3a4: [0;33mVoltage_acquisitiontask[0m[0m at [0;32m/home/dawn/esp32/ble/main/ina2199.c[0m[0m:[1;31m21[0m
+[0m--- 0x4080f511: [0;33m_esp_error_check_failed[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x4080f51c: [0;33m__ubsan_include[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40804eb4: [0;33mr_ble_ll_mtrack_update[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m

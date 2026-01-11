@@ -1,0 +1,1287 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x6c (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001a378
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=2ce48h (183880) map[0m
+[0;32mI (133) esp_image: segment 1: paddr=0003ce70 vaddr=40800000 size=031a8h ( 12712) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=e4d38h (937272) map[0m
+[0;32mI (317) esp_image: segment 3: paddr=00124d60 vaddr=408031a8 size=11830h ( 71728) load[0m
+[0;32mI (333) esp_image: segment 4: paddr=00136598 vaddr=408149e0 size=025e4h (  9700) load[0m
+[0;32mI (341) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (342) boot: Disabling RNG early entropy source...[0m
+[0;32mI (354) cpu_start: Unicore app[0m
+[0;32mI (1400) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrai[0;32mI (3130) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (3130) BLE_CFG: 4a d9 68 9d 92 89 [0m
+[0;32mI (3140) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (3140) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (3540) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (3910) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (4200) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (5680) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (5940) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (5940) BLE_CFG: 01 00 [0m
+[0;32mI (5960) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (5960) BLE_CFG: 00 [0m
+[0;32mI (5980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (5980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (6000) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (6060) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (6060) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (7020) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (7020) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (8010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (8010) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (9000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (9000) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (10020) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (10020) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (11040) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (11040) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (11430) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (11550) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (12640) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (12930) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (12930) BLE_CFG: 01 00 [0m
+[0;32mI (12950) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (12950) BLE_CFG: 00 [0m
+[0;32mI (12990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (12990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (12990) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (14010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (14010) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (15000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (15000) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (15990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (15990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (17010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (17010) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (18000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (18000) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (18990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (18990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (19380) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (19500) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (20410) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (20720) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (20720) BLE_CFG: 01 00 [0m
+[0;32mI (20740) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (20740) BLE_CFG: 00 [0m
+[0;32mI (20790) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (20790) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (20790) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (21780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (21780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (22800) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (22800) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (23820) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (23820) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (24780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (24780) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (25800) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (25800) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (26790) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (26790) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (27180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (27300) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (28180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (28500) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (28500) BLE_CFG: 01 00 [0m
+[0;32mI (28520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (28520) BLE_CFG: 00 [0m
+[0;32mI (28560) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (28560) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (28560) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (29580) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (29580) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (30570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (30570) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (31560) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (31560) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (32580) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (32580) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (33570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (33570) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (34590) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (34590) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (34980) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (35100) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (35950) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (36260) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (36260) BLE_CFG: 01 00 [0m
+[0;32mI (36290) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (36290) BLE_CFG: 00 [0m
+[0;32mI (36330) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (36330) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (36330) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (37350) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (37350) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (38340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (38340) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (39360) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (39360) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (40350) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (40350) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (41340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (41340) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (42330) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (42330) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (42720) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (42840) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (43750) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (44080) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (44080) BLE_CFG: 01 00 [0m
+[0;32mI (44100) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (44100) BLE_CFG: 00 [0m
+[0;32mI (44130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (44130) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (44130) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (45180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (45180) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (46140) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (46140) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (47130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (47130) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (48150) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (48150) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (49140) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (49140) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (50160) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (50160) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (50550) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (50670) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (51520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (51840) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (51840) BLE_CFG: 01 00 [0m
+[0;32mI (51860) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (51860) BLE_CFG: 00 [0m
+[0;32mI (51900) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (51900) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (51900) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (52920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (52920) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (53910) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (53910) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (54900) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (54900) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (55920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (55920) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (56910) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (56910) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (57930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (57930) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (58320) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (58440) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (59290) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (59620) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (59620) BLE_CFG: 01 00 [0m
+[0;32mI (59650) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (59650) BLE_CFG: 00 [0m
+[0;32mI (59670) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (59670) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (59680) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (60690) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (60690) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (61710) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (61710) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (62700) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (62700) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (63690) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (63690) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (64680) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (64680) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (65700) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (65700) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (66090) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (66210) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (67090) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (67430) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (67430) BLE_CFG: 01 00 [0m
+[0;32mI (67450) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (67450) BLE_CFG: 00 [0m
+[0;32mI (67500) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (67510) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (67510) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (68520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (68520) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (69510) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (69510) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (70890) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (71010) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;33mW (71610) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (71610) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (71620) BLE_CFG: advertising start successfully[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (74930) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (74930) BLE_CFG: 4a d9 68 9d 92 89 [0m
+[0;32mI (74930) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (74930) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (75340) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (75670) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (75910) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (75910) BLE_CFG: 01 00 [0m
+[0;32mI (75930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (75930) BLE_CFG: 00 [0m
+[0;32mI (75960) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (75970) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (75970) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (76980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (76980) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (78000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (78000) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (78990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (78990) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (79980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (79980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (80400) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (80520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (81370) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (81690) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (81690) BLE_CFG: 01 00 [0m
+[0;32mI (81710) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (81710) BLE_CFG: 00 [0m
+[0;32mI (81750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (81760) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (81760) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (82770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (82770) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (83760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (83760) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (84750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (84750) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (85770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (85780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (86760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (86770) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (87780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (87790) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (88180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (88290) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (89140) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (89460) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (89460) BLE_CFG: 01 00 [0m
+[0;32mI (89480) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (89480) BLE_CFG: 00 [0m
+[0;32mI (89520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (89530) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (89530) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (90540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (90550) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (91530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (91540) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (92550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (92560) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (93540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (93550) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (94530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (94540) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (95550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (95560) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (95950) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (96050) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (96930) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (97260) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (97260) BLE_CFG: 01 00 [0m
+[0;32mI (97280) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (97280) BLE_CFG: 00 [0m
+[0;32mI (97310) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (97340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (97350) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (98330) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (98340) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (99360) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (99360) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (100340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (100350) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (101330) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (101340) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (102350) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (102360) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (103340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (103350) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (103860) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (103970) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (104730) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (105060) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (105060) BLE_CFG: 01 00 [0m
+[0;32mI (105080) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (105080) BLE_CFG: 00 [0m
+[0;32mI (105120) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (105120) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (105120) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (106130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (106140) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (107120) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (107130) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (108140) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (108150) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (109130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (109140) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (110150) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (110160) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (111150) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (111150) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (111540) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (111650) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (112530) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (112870) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (112870) BLE_CFG: 01 00 [0m
+[0;32mI (112890) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (112890) BLE_CFG: 00 [0m
+[0;32mI (112950) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (112950) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (112950) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (113970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (113970) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (114950) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (114960) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (115950) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (115950) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (116970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (116970) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (117960) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (117960) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (118950) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (118950) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (119340) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (119450) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (120330) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (120650) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (120650) BLE_CFG: 01 00 [0m
+[0;32mI (120670) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (120670) BLE_CFG: 00 [0m
+[0;32mI (120720) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (120720) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (120720) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (121740) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (121740) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (122730) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (122730) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (123720) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (123720) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (124740) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (124740) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (125730) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (125730) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (126750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (126750) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (127140) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (127250) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (128130) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (128460) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (128460) BLE_CFG: 01 00 [0m
+[0;32mI (128480) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (128480) BLE_CFG: 00 [0m
+[0;32mI (128520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (128520) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (128520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (129540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (129540) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (130530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (130530) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (131520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (131520) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (132570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (132570) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (133530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (133530) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (134550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (134550) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (134940) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (135050) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (135930) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (136240) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (136240) BLE_CFG: 01 00 [0m
+[0;32mI (136260) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (136260) BLE_CFG: 00 [0m
+[0;32mI (136280) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (136280) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (136310) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (137310) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (137310) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (138300) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (138300) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (139320) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (139320) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (140310) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (140310) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (141330) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (141330) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (142320) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (142320) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (142980) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (143090) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (143700) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (144030) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (144030) BLE_CFG: 01 00 [0m
+[0;32mI (144050) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (144050) BLE_CFG: 00 [0m
+[0;32mI (144090) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (144090) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (144090) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (145110) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (145110) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (146100) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (146100) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (147120) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (147120) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (148110) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (148110) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (149100) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (149100) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (150120) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (150120) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (150480) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (150590) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (151500) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (151840) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (151840) BLE_CFG: 01 00 [0m
+[0;32mI (151860) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (151860) BLE_CFG: 00 [0m
+[0;32mI (151920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (151920) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (151920) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (152940) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (152940) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (153930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (153930) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (154920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (154920) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (155910) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (155910) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (156930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (156930) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (157920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (157920) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (158310) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (158420) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (159330) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (159670) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (159670) BLE_CFG: 01 00 [0m
+[0;32mI (159690) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (159690) BLE_CFG: 00 [0m
+[0;32mI (159750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (159750) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (159750) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (160770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (160770) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (161760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (161760) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (162750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (162750) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (163770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (163770) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (164760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (164760) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (165780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (165780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (166170) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (166290) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (167130) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (167470) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (167470) BLE_CFG: 01 00 [0m
+[0;32mI (167490) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (167490) BLE_CFG: 00 [0m
+[0;32mI (167550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (167550) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (167550) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (168540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (168540) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (169560) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (169560) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (170550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (170550) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (171570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (171570) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (172530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (172530) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (173550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (173550) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (173940) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (174060) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (174930) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (175270) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (175270) BLE_CFG: 01 00 [0m
+[0;32mI (175320) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (175320) BLE_CFG: 00 [0m
+[0;32mI (175320) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (175380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (175380) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (176400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (176400) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (177390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (177390) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (178380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (178380) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (179400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (179400) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (180390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (180390) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (181380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (181380) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (181770) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (181890) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (182790) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (183110) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (183110) BLE_CFG: 01 00 [0m
+[0;32mI (183130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (183130) BLE_CFG: 00 [0m
+[0;32mI (183180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (183180) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (183180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (184200) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (184200) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (185190) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (185190) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (186180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (186180) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (187200) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (187200) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (188190) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (188190) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (189180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (189180) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (189570) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (189690) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (190560) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (190900) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (190900) BLE_CFG: 01 00 [0m
+[0;32mI (190910) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (190910) BLE_CFG: 00 [0m
+[0;32mI (190930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (190930) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (190950) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (191970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (191970) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (192960) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (192960) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (193980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (193980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (194970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (194970) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (195990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (195990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (196980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (196980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (197370) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (197490) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (198360) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (198700) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (198700) BLE_CFG: 01 00 [0m
+[0;32mI (198720) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (198730) BLE_CFG: 00 [0m
+[0;32mI (198780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (198780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (198780) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (199770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (199770) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (200790) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (200790) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (201780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (201780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (202800) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (202800) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (203790) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (203790) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (204780) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (204780) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (205140) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (205260) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (206160) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (206490) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (206490) BLE_CFG: 01 00 [0m
+[0;32mI (206510) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (206510) BLE_CFG: 00 [0m
+[0;32mI (206550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (206550) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (206550) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (207570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (207570) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (208560) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (208560) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (209580) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (209580) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (210570) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (210570) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (211590) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (211590) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (212580) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (212580) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (212970) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (213090) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (213960) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (214290) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (214290) BLE_CFG: 01 00 [0m
+[0;32mI (214310) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (214310) BLE_CFG: 00 [0m
+[0;32mI (214350) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (214350) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (214350) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (215370) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (215370) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (216360) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (216360) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (217380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (217380) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (218370) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (218370) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (219360) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (219360) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (220380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (220380) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (220770) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (220890) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (221790) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (222120) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (222120) BLE_CFG: 01 00 [0m
+[0;32mI (222130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (222130) BLE_CFG: 00 [0m
+[0;32mI (222180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (222180) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (222180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (223200) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (223200) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (224190) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (224190) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (225210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (225210) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (226200) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (226200) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (227190) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (227190) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (228210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (228210) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (228630) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (228750) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (229590) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (229930) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (229930) BLE_CFG: 01 00 [0m
+[0;32mI (229960) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (229960) BLE_CFG: 00 [0m
+[0;32mI (230010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (230010) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (230010) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (231000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (231000) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (232020) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (232020) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (233010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (233010) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (234030) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (234030) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (235020) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (235020) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (236010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (236010) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (236400) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (236520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (237420) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (237740) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (237740) BLE_CFG: 01 00 [0m
+[0;32mI (237760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (237760) BLE_CFG: 00 [0m
+[0;32mI (237810) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (237810) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (237810) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (238830) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (238830) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (239820) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (239820) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (240810) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (240810) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (241800) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (241800) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (242820) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (242820) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (243810) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (243810) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (244200) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (244320) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (245190) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (245530) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (245530) BLE_CFG: 01 00 [0m
+[0;32mI (245550) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (245550) BLE_CFG: 00 [0m
+[0;32mI (245580) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (245580) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (245580) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (246600) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (246600) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (247620) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (247620) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (248610) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (248610) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (249600) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (249600) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (250620) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (250620) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (251610) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (251610) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (252000) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (252120) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (252990) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (253330) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (253330) BLE_CFG: 01 00 [0m
+[0;32mI (253340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (253340) BLE_CFG: 00 [0m
+[0;32mI (253360) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (253360) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (253410) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (254400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (254400) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (255390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (255390) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (256380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (256380) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (257400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (257400) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (258390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (258390) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (259380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (259380) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (259770) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (259890) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (260790) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (261130) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (261130) BLE_CFG: 01 00 [0m
+[0;32mI (261160) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (261160) BLE_CFG: 00 [0m
+[0;32mI (261210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (261210) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (261210) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (262230) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (262230) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (263220) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (263220) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (264210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (264210) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (265200) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (265200) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (266220) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (266220) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (267210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (267210) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (267600) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (267720) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (268590) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (268900) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (268900) BLE_CFG: 01 00 [0m
+[0;32mI (268920) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (268920) BLE_CFG: 00 [0m
+[0;32mI (268980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (268980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (268980) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (269970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (269970) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (270990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (270990) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (271980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (271980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (273000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (273000) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (273990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (273990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (274980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (274980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (275370) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (275490) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (276360) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (276700) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (276700) BLE_CFG: 01 00 [0m
+[0;32mI (276750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (276750) BLE_CFG: 00 [0m
+[0;32mI (276750) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (276810) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (276810) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (277830) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (277830) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (278850) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (278850) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (279840) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (279840) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (280830) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (280830) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (281850) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (281850) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (282840) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (282840) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (283230) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (283350) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (284250) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (284570) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (284570) BLE_CFG: 01 00 [0m
+[0;32mI (284590) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (284590) BLE_CFG: 00 [0m
+[0;32mI (284640) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (284640) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (284640) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (285660) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (285660) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (286650) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (286650) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (287670) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (287670) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (288660) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (288660) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (289650) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (289650) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (290670) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (290670) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (291060) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (291180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (292050) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (292400) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (292400) BLE_CFG: 01 00 [0m
+[0;32mI (292420) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (292420) BLE_CFG: 00 [0m
+[0;32mI (292470) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (292470) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (292470) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (293490) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (293490) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (294510) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (294510) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (295500) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (295500) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (296490) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (296490) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (297480) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (297480) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (298500) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (298500) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (298890) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (299010) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (299880) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (300170) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (300170) BLE_CFG: 01 00 [0m
+[0;32mI (300190) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (300190) BLE_CFG: 00 [0m
+[0;32mI (300240) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (300240) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (300240) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (301260) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (301260) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (302250) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (302250) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (303270) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (303270) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (304260) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (304260) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (305250) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (305250) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (306270) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (306270) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (306690) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (306810) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (307650) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (307950) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (307950) BLE_CFG: 01 00 [0m
+[0;32mI (307970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (307970) BLE_CFG: 00 [0m
+[0;32mI (308010) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (308010) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (308010) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (309030) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (309030) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (310050) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (310050) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (311070) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (311070) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (312030) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (312030) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (313050) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (313050) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (314040) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (314040) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (314400) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (314520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (315450) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (315810) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (315810) BLE_CFG: 01 00 [0m
+[0;32mI (315830) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (315830) BLE_CFG: 00 [0m
+[0;32mI (315870) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (315870) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (315870) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (316890) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (316890) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (317880) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (317880) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (318900) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (318900) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (319890) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (319890) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (320880) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (320880) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (321870) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (321870) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (322260) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (322380) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (323310) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (323630) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (323630) BLE_CFG: 01 00 [0m
+[0;32mI (323650) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (323650) BLE_CFG: 00 [0m
+[0;32mI (323680) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (323680) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (323700) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (324720) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (324720) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (325710) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (325710) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (326730) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (326730) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (327720) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (327720) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (328710) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (328710) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (329730) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (329730) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (330120) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (330240) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (331080) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (331380) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (331380) BLE_CFG: 01 00 [0m
+[0;32mI (331390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (331390) BLE_CFG: 00 [0m
+[0;32mI (331420) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (331420) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (331470) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (332460) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (332460) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (333450) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (333450) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (334440) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (334440) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (335460) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (335460) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (336450) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (336450) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (337440) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (337440) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (337830) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (337950) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (338820) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (339150) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (339150) BLE_CFG: 01 00 [0m
+[0;32mI (339170) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (339170) BLE_CFG: 00 [0m
+[0;32mI (339210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (339210) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (339210) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (340230) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (340230) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (341220) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (341220) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (342240) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (342240) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (343230) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (343230) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (344220) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (344220) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (345210) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (345210) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (345600) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (345720) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (346590) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (346910) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (346910) BLE_CFG: 01 00 [0m
+[0;32mI (346930) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (346930) BLE_CFG: 00 [0m
+[0;32mI (346980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (346980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (346980) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (347970) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (347970) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (348990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (348990) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (349980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (349980) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (351000) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (351000) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (351990) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (351990) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (352980) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (352980) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (353610) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (353730) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (354360) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (354690) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (354690) BLE_CFG: 01 00 [0m
+[0;32mI (354700) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (354710) BLE_CFG: 00 [0m
+[0;32mI (354750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (354750) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (354750) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (355770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (355770) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (356760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (356760) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (357750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (357750) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (358770) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (358770) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (359760) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (359760) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (360750) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (360750) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (361140) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (361260) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (362130) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (362440) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (362440) BLE_CFG: 01 00 [0m
+[0;32mI (362460) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (362460) BLE_CFG: 00 [0m
+[0;32mI (362500) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (362500) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (362520) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (363540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (363540) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (364530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (364530) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (365520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (365520) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (366540) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (366540) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (367530) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (367530) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (368520) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (368520) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (368910) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (369030) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (370020) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (370320) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (370320) BLE_CFG: 01 00 [0m
+[0;32mI (370340) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (370340) BLE_CFG: 00 [0m
+[0;32mI (370380) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (370380) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (370380) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (371400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (371400) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (372390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (372390) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (373410) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (373410) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (374400) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (374400) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (375390) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (375390) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (376410) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (376410) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (376800) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (376920) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (377790) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (378110) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (378110) BLE_CFG: 01 00 [0m
+[0;32mI (378130) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (378130) BLE_CFG: 00 [0m
+[0;32mI (378180) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (378180) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (378180) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m

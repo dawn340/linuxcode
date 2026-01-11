@@ -1,0 +1,125 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/demo.c.obj
+/home/dawn/esp32/ble/main/demo.c: In function 'list_item_event_cb':
+/home/dawn/esp32/ble/main/demo.c:43:21: warning: unused variable 'code' [-Wunused-variable]
+   43 |     lv_event_code_t code = lv_event_get_code(event); // 获取对象产生的事件码
+      |                     ^~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'battery_cap_save_cb':
+/home/dawn/esp32/ble/main/demo.c:197:40: warning: passing argument 2 of 'ble_nvs_total_batt_cap_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  197 |     ble_nvs_total_batt_cap_write(value,sv1_char1_value);
+      |                                        ^~~~~~~~~~~~~~~
+      |                                        |
+      |                                        char *
+In file included from /home/dawn/esp32/ble/main/demo.c:13:
+/home/dawn/esp32/ble/main/nvs.h:23:73: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   23 | esp_err_t ble_nvs_total_batt_cap_write(uint32_t new_capacity, uint32_t *char_value) ;
+      |                                                               ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'charge_vol_save_cb':
+/home/dawn/esp32/ble/main/demo.c:210:38: warning: passing argument 2 of 'ble_nvs_charging_vol_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  210 |     ble_nvs_charging_vol_write(value,sv1_char2_value);
+      |                                      ^~~~~~~~~~~~~~~
+      |                                      |
+      |                                      char *
+/home/dawn/esp32/ble/main/nvs.h:27:66: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   27 | esp_err_t ble_nvs_charging_vol_write(uint32_t new_vol, uint32_t *char_value);
+      |                                                        ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'discharge_vol_save_cb':
+/home/dawn/esp32/ble/main/demo.c:223:41: warning: passing argument 2 of 'ble_nvs_discharging_vol_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  223 |     ble_nvs_discharging_vol_write(value,sv1_char3_value);
+      |                                         ^~~~~~~~~~~~~~~
+      |                                         |
+      |                                         char *
+/home/dawn/esp32/ble/main/nvs.h:43:69: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   43 | esp_err_t ble_nvs_discharging_vol_write(uint32_t new_vol, uint32_t *char_value);
+      |                                                           ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'least_cap_save_cb':
+/home/dawn/esp32/ble/main/demo.c:236:39: warning: passing argument 2 of 'ble_nvs_remaining_cap_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  236 |     ble_nvs_remaining_cap_write(value,sv1_char4_value);
+      |                                       ^~~~~~~~~~~~~~~
+      |                                       |
+      |                                       char *
+/home/dawn/esp32/ble/main/nvs.h:39:72: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   39 | esp_err_t ble_nvs_remaining_cap_write(uint32_t new_capacity, uint32_t *char_value);
+      |                                                              ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'low_alert_save_cb':
+/home/dawn/esp32/ble/main/demo.c:249:39: warning: passing argument 2 of 'ble_nvs_low_cap_alert_write' from incompatible pointer type [-Wincompatible-pointer-types]
+  249 |     ble_nvs_low_cap_alert_write(value,sv1_char6_value);
+      |                                       ^~~~~~~~~~~~~~~
+      |                                       |
+      |                                       char *
+/home/dawn/esp32/ble/main/nvs.h:47:69: note: expected 'uint32_t *' {aka 'long unsigned int *'} but argument is of type 'char *'
+   47 | esp_err_t ble_nvs_low_cap_alert_write(uint32_t new_alert, uint32_t *char_value);
+      |                                                           ~~~~~~~~~~^~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c: At top level:
+/home/dawn/esp32/ble/main/demo.c:267:20: warning: initialization of 'void (*)(int)' from incompatible pointer type 'void (*)(uint32_t)' {aka 'void (*)(long unsigned int)'} [-Wincompatible-pointer-types]
+  267 |         .save_cb = battery_cap_save_cb
+      |                    ^~~~~~~~~~~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c:267:20: note: (near initialization for 'spinbox_pages[1].save_cb')
+/home/dawn/esp32/ble/main/demo.c:274:20: warning: initialization of 'void (*)(int)' from incompatible pointer type 'void (*)(uint32_t)' {aka 'void (*)(long unsigned int)'} [-Wincompatible-pointer-types]
+  274 |         .save_cb = charge_vol_save_cb
+      |                    ^~~~~~~~~~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c:274:20: note: (near initialization for 'spinbox_pages[2].save_cb')
+/home/dawn/esp32/ble/main/demo.c:281:20: warning: initialization of 'void (*)(int)' from incompatible pointer type 'void (*)(uint32_t)' {aka 'void (*)(long unsigned int)'} [-Wincompatible-pointer-types]
+  281 |         .save_cb = discharge_vol_save_cb
+      |                    ^~~~~~~~~~~~~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c:281:20: note: (near initialization for 'spinbox_pages[3].save_cb')
+/home/dawn/esp32/ble/main/demo.c:288:20: warning: initialization of 'void (*)(int)' from incompatible pointer type 'void (*)(uint32_t)' {aka 'void (*)(long unsigned int)'} [-Wincompatible-pointer-types]
+  288 |         .save_cb = least_cap_save_cb
+      |                    ^~~~~~~~~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c:288:20: note: (near initialization for 'spinbox_pages[4].save_cb')
+/home/dawn/esp32/ble/main/demo.c:295:20: warning: initialization of 'void (*)(int)' from incompatible pointer type 'void (*)(uint32_t)' {aka 'void (*)(long unsigned int)'} [-Wincompatible-pointer-types]
+  295 |         .save_cb = low_alert_save_cb
+      |                    ^~~~~~~~~~~~~~~~~
+/home/dawn/esp32/ble/main/demo.c:295:20: note: (near initialization for 'spinbox_pages[5].save_cb')
+/home/dawn/esp32/ble/main/demo.c: In function 'start_anim1':
+/home/dawn/esp32/ble/main/demo.c:552:48: warning: passing argument 2 of 'lv_anim_del' from incompatible pointer type [-Wincompatible-pointer-types]
+  552 |     if(is_anim1_running) lv_anim_del(battery2, anim2_cb);
+      |                                                ^~~~~~~~
+      |                                                |
+      |                                                void (*)(lv_anim_t *, int32_t) {aka void (*)(struct _lv_anim_t *, long int)}
+In file included from /home/dawn/esp32/ble/components/lvgl/src/misc/lv_anim_timeline.h:16,
+                 from /home/dawn/esp32/ble/components/lvgl/lvgl.h:30,
+                 from /home/dawn/esp32/ble/main/demo.h:3,
+                 from /home/dawn/esp32/ble/main/demo.c:1:
+/home/dawn/esp32/ble/components/lvgl/src/misc/lv_anim.h:348:49: note: expected 'lv_anim_exec_xcb_t' {aka 'void (*)(void *, long int)'} but argument is of type 'void (*)(lv_anim_t *, int32_t)' {aka 'void (*)(struct _lv_anim_t *, long int)'}
+  348 | bool lv_anim_del(void * var, lv_anim_exec_xcb_t exec_cb);
+      |                              ~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/dawn/esp32/ble/main/demo.c:553:32: warning: passing argument 2 of 'lv_anim_del' from incompatible pointer type [-Wincompatible-pointer-types]
+  553 |     else lv_anim_del(battery1, anim1_cb);
+      |                                ^~~~~~~~
+      |                                |
+      |                                void (*)(lv_anim_t *, int32_t) {aka void (*)(struct _lv_anim_t *, long int)}
+/home/dawn/esp32/ble/components/lvgl/src/misc/lv_anim.h:348:49: note: expected 'lv_anim_exec_xcb_t' {aka 'void (*)(void *, long int)'} but argument is of type 'void (*)(lv_anim_t *, int32_t)' {aka 'void (*)(struct _lv_anim_t *, long int)'}
+  348 | bool lv_anim_del(void * var, lv_anim_exec_xcb_t exec_cb);
+      |                              ~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/dawn/esp32/ble/main/demo.c: In function 'start_anim2':
+/home/dawn/esp32/ble/main/demo.c:579:48: warning: passing argument 2 of 'lv_anim_del' from incompatible pointer type [-Wincompatible-pointer-types]
+  579 |     if(is_anim1_running) lv_anim_del(battery1, anim1_cb);
+      |                                                ^~~~~~~~
+      |                                                |
+      |                                                void (*)(lv_anim_t *, int32_t) {aka void (*)(struct _lv_anim_t *, long int)}
+/home/dawn/esp32/ble/components/lvgl/src/misc/lv_anim.h:348:49: note: expected 'lv_anim_exec_xcb_t' {aka 'void (*)(void *, long int)'} but argument is of type 'void (*)(lv_anim_t *, int32_t)' {aka 'void (*)(struct _lv_anim_t *, long int)'}
+  348 | bool lv_anim_del(void * var, lv_anim_exec_xcb_t exec_cb);
+      |                              ~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/dawn/esp32/ble/main/demo.c:580:32: warning: passing argument 2 of 'lv_anim_del' from incompatible pointer type [-Wincompatible-pointer-types]
+  580 |     else lv_anim_del(battery2, anim2_cb);
+      |                                ^~~~~~~~
+      |                                |
+      |                                void (*)(lv_anim_t *, int32_t) {aka void (*)(struct _lv_anim_t *, long int)}
+/home/dawn/esp32/ble/components/lvgl/src/misc/lv_anim.h:348:49: note: expected 'lv_anim_exec_xcb_t' {aka 'void (*)(void *, long int)'} but argument is of type 'void (*)(lv_anim_t *, int32_t)' {aka 'void (*)(struct _lv_anim_t *, long int)'}
+  348 | bool lv_anim_del(void * var, lv_anim_exec_xcb_t exec_cb);
+      |                              ~~~~~~~~~~~~~~~~~~~^~~~~~~
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable main.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c6 image...
+MMU page size not specified, set to 64 KB
+Merged 1 ELF section
+Successfully created esp32c6 image.
+Generated /home/dawn/esp32/ble/build/main.bin
+[7/7] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x12c9a0 bytes. Smallest app partition is 0x200000 bytes. 0xd3660 bytes (41%) free.

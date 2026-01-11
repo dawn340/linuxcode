@@ -1,0 +1,16 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ina2199.c.obj
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable main.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c6 image...
+MMU page size not specified, set to 64 KB
+Merged 1 ELF section
+Successfully created esp32c6 image.
+Generated /home/dawn/esp32/ble/build/main.bin
+[7/7] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x131340 bytes. Smallest app partition is 0x200000 bytes. 0xcecc0 bytes (40%) free.

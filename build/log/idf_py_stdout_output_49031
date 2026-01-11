@@ -1,0 +1,435 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001a36e
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (150) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e8054h (950356) map[0m
+[0;32mI (332) esp_image: segment 3: paddr=0013807c vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (341) esp_image: segment 4: paddr=00141028 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (348) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (349) boot: Disabling RNG early entropy source...[0m
+[0;32mI (361) cpu_start: Unicore app[0m
+[0;33mW (370) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (376) cpu_start: Pro cpu start user code[0m
+[0;32mI (377) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (377) cpu_start: Application information:[0m
+[0;32mI (379) cpu_start: Project name:     main[0m
+[0;32mI (384) cpu_start: App version:      1[0m
+[0;32mI (389) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (395) cpu_start: ELF file SHA256:  fb9d4a1e1...[0m
+[0;32mI (400) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (407) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (411) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (416) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (421) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (428) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (434) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (440) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (448) spi_flash: detected chip: generic[0m
+[0;32mI (452) spi_flash: flash io: dio[0m
+[0;33mW (455) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (469) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (479) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (486) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (493) coexist: coex firmware version: 79504ce[0m
+[0;32mI (499) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (514) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (514) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (524) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (524) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (534) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (544) 初始化NVS数据完成: 成功[0m
+[0;32mI (544) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) st7789: create esp_lcd_new_panel[0m
+[0;32mI (564) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1424) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1434) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1464) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1464) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1464) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1464) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1544) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1564) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1564) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1564) BLE_CFG: advertising start successfully[0m
+[0;32mI (1574) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1574) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;31mE (1654) i2c: clear bus error[0m
+[0;32mI (1654) main_task: Returned from app_main()[0m
+[0;31mE (2654) i2c: clear bus error[0m
+[0;31mE (2654) i2cdev_legacy: i2c_master_cmd_begin failed for read_reg: 263 (ESP_ERR_TIMEOUT)[0m
+ESP_ERROR_CHECK failed: esp_err_t 0x107 (ESP_ERR_TIMEOUT) at 0x4200f394
+file: "./main/ina2199.c" line 16
+func: Voltage_acquisitiontask
+expression: ina219_init(&dev)
+
+abort() was called at PC 0x4080f511 on core 0
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x4080f51c  SP      : 0x40837d30  GP      : 0x408166e0  
+TP      : 0x40804eb4  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x40837d94  A0      : 0x40837d5c  A1      : 0x40837d92  
+A2      : 0x00000000  A3      : 0x40837d89  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x4080f51c in esp_system_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/port/esp_system_chip.c:93
+#2  0x40814ba0 in abort () at /home/dawn/esp32/esp-idf/components/newlib/abort.c:38
+#3  0x4080f514 in _esp_error_check_failed (rc=<optimized out>, file=<optimized out>, line=<optimized out>, function=<optimized out>, expression=<optimized out>) at /home/dawn/esp32/esp-idf/components/esp_system/esp_err.c:50
+#4  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: fb9d4a1e1
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e8054h (950356) map[0m
+[0;32mI (558) esp_image: segment 3: paddr=0013807c vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (575) esp_image: segment 4: paddr=00141028 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (590) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (591) boot: Disabling RNG early entropy source...[0m
+[0;32mI (602) cpu_start: Unicore app[0m
+[0;33mW (612) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (619) cpu_start: Pro cpu start user code[0m
+[0;32mI (619) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (619) cpu_start: Application information:[0m
+[0;32mI (622) cpu_start: Project name:     main[0m
+[0;32mI (626) cpu_start: App version:      1[0m
+[0;32mI (631) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (637) cpu_start: ELF file SHA256:  fb9d4a1e1...[0m
+[0;32mI (642) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (649) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (654) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (659) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (663) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (670) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (677) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (683) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (690) spi_flash: detected chip: generic[0m
+[0;32mI (694) spi_flash: flash io: dio[0m
+[0;33mW (698) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (711) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (722) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (728) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (735) coexist: coex firmware version: 79504ce[0m
+[0;32mI (741) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (746) main_task: Started on CPU0[0m
+[0;32mI (746) main_task: Calling app_main()[0m
+[0;32mI (756) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (756) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (766) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (766) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (776) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (786) 初始化NVS数据完成: 成功[0m
+[0;32mI (786) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (796) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) st7789: create esp_lcd_new_panel[0m
+[0;32mI (806) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1666) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1676) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1706) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1706) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1706) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1706) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1786) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1806) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1806) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1806) BLE_CFG: advertising start successfully[0m
+[0;32mI (1816) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1816) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;32mI (1866) main_task: Returned from app_main()[0m
+[0;31mE (2896) i2c: clear bus error[0m
+[0;31mE (2896) i2cdev_legacy: i2c_master_cmd_begin failed for read_reg: 263 (ESP_ERR_TIMEOUT)[0m
+ESP_ERROR_CHECK failed: esp_err_t 0x107 (ESP_ERR_TIMEOUT) at 0x4200f394
+file: "./main/ina2199.c" line 16
+func: Voltage_acquisitiontask
+expression: ina219_init(&dev)
+
+abort() was called at PC 0x4080f511 on core 0
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x4080f51c  SP      : 0x40837d30  GP      : 0x408166e0  
+TP      : 0x40804eb4  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x40837d94  A0      : 0x40837d5c  A1      : 0x40837d92  
+A2      : 0x00000000  A3      : 0x40837d89  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x4080f51c in esp_system_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/port/esp_system_chip.c:93
+#2  0x40814ba0 in abort () at /home/dawn/esp32/esp-idf/components/newlib/abort.c:38
+#3  0x4080f514 in _esp_error_check_failed (rc=<optimized out>, file=file@entry=0x420f4c2c "", line=line@entry=16, function=function@entry=0x42110af0 <__func__.0> "", expression=expression@entry=0x420f4c50 "") at /home/dawn/esp32/esp-idf/components/esp_system/esp_err.c:50
+#4  0x4200f398 in Voltage_acquisitiontask (pv=<optimized out>) at /home/dawn/esp32/ble/main/ina2199.c:16
+#5  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+40838010: 0x00000023 0x4081d4c4 0x4081d4c4 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff
+40838030: 0x40837fc8 0x00000017 0xe050e000 0x0000d400 0x00040002 0x00000001 0x40837fc8 0x0000002f
+40838050: 0x4081d4c4 0x4081d4c4 0x00000000 0x00000000 0x00000000 0xffff0000 0xffffffff 0x0000ffff
+40838070: 0x00000000 0x00ffffff 0x40837fc8 0x00000056 0x00000000 0x40838080 0x00000000 0x00000000
+40838090: 0x00000000 0x40838098 0xffffffff 0x40838098 0x40838098 0x00000000 0x408380ac 0xffffffff
+408380b0: 0x408380ac 0x408380ac 0x00000001 0x00000001 0x00000000 0x0000ffff 0x00000000 0x00000000
+408380d0: 0x40838078 0x00000054 0x00000000 0x408380d8 0x00000000 0x00000000 0x00000000 0x408380f0
+408380f0: 0xffffffff 0x408380f0 0x408380f0 0x00000000 0x40838104 0xffffffff 0x40838104 0x40838104
+40838110: 0x00000001 0x00000001 0x00000000 0x4000ffff 0x00000000 0x40838128 0x408380d0 0x0000006c
+
+
+
+ELF file SHA256: fb9d4a1e1
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e8054h (950356) map[0m
+[0;32mI (558) esp_image: segment 3: paddr=0013807c vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (575) esp_image: segment 4: paddr=00141028 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (590) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (591) boot: Disabling RNG early entropy source...[0m
+[0;32mI (602) cpu_start: Unicore app[0m
+[0;33mW (612) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (619) cpu_start: Pro cpu start user code[0m
+[0;32mI (619) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (619) cpu_start: Application information:[0m
+[0;32mI (622) cpu_start: Project name:     main[0m
+[0;32mI (626) cpu_start: App version:      1[0m
+[0;32mI (631) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (637) cpu_start: ELF file SHA256:  fb9d4a1e1...[0m
+[0;32mI (642) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (649) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (654) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (659) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (663) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (670) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (677) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (683) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (690) spi_flash: detected chip: generic[0m
+[0;32mI (694) spi_flash: flash io: dio[0m
+[0;33mW (698) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (711) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (722) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (728) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (735) coexist: coex firmware version: 79504ce[0m
+[0;32mI (741) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (746) main_task: Started on CPU0[0m
+[0;32mI (746) main_task: Calling app_main()[0m
+[0;32mI (756) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (756) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (766) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (766) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (776) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (786) 初始化NVS数据完成: 成功[0m
+[0;32mI (786) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (796) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) st7789: create esp_lcd_new_panel[0m
+[0;32mI (806) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1656) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1666) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1676) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1706) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1706) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1706) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1706) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1786) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1806) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1806) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1806) BLE_CFG: advertising start successfully[0m
+[0;32mI (1816) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;33mW (1816) i2cdev_legacy: [0x40 at 0] Could not register device: ESP_ERR_INVALID_STATE[0m
+[0;32mI (1866) main_task: Returned from app_main()[0m
+[0;31mE (2896) i2c: clear bus error[0m
+[0;31mE (2896) i2cdev_legacy: i2c_master_cmd_begin failed for read_reg: 263 (ESP_ERR_TIMEOUT)[0m
+ESP_ERROR_CHECK failed: esp_err_t 0x107 (ESP_ERR_TIMEOUT) at 0x4200f394
+file: "./main/ina2199.c" line 16
+func: Voltage_acquisitiontask
+expression: ina219_init(&dev)
+
+abort() was called at PC 0x4080f511 on core 0
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x4080f51c  SP      : 0x40837d30  GP      : 0x408166e0  
+TP      : 0x40804eb4  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x40837d94  A0      : 0x40837d5c  A1      : 0x40837d92  
+A2      : 0x00000000  A3      : 0x40837d89  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x4080f51c in esp_system_abort (details=details@entry=0x40837d5c "abort() was called at PC 0x4080f511 on core 0") at /home/dawn/esp32/esp-idf/components/esp_system/port/esp_system_chip.c:93
+#2  0x40814ba0 in abort () at /home/dawn/esp32/esp-idf/components/newlib/abort.c:38
+#3  0x4080f514 in _esp_error_check_failed (rc=<optimized out>, file=file@entry=0x420f4c2c "", line=line@entry=16, function=function@entry=0x42110af0 <__func__.0> "", expression=expression@entry=0x420f4c50 "") at /home/dawn/esp32/esp-idf/components/esp_system/esp_err.c:50
+#4  0x4200f398 in Voltage_acquisitiontask (pv=<optimized out>) at /home/dawn/esp32/ble/main/ina2199.c:16
+#5  0x00000000 in ?? ()
+Backtrace stopped: frame did not save the PC
+
+
+
+ELF file SHA256: fb9d4a1e1
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330bch (209084) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=000430e4 vaddr=40800000 size=0cf34h ( 53044) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e8054h (950356) map[0m
+[0;32mI (558) esp_image: segment 3: paddr=0013807c vaddr=4080cf34 size=08fa4h ( 36772) load[0m
+[0;32mI (575) esp_image: segment 4: paddr=00141028 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (590) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (591) boot: Disabling RNG early entropy source...[0m
+[0;32mI (602) cpu_start: Unicore app[0m
+[0;33mW (612) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (619) cpu_start: Pro cpu start user code[0m
+[0;32mI (619) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (619) cpu_start: Application information:[0m
+[0;32mI (622) cpu_start: Project name:     main[0m
+[0;32mI (626) cpu_start: App version:      1[0m
+[0;32mI (631) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (637) cpu_start: ELF file SHA256:  fb9d4a1e1...[0m
+[0;32mI (642) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (649) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (654) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (659) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (663) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (670) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (677) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (683) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (690) spi_flash: detected chip: generic[0m
+[0;32mI (694) spi_flash: flash io: dio[0m
+[0;33mW (698) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (711) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (722) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (728) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (735) coexist: coex firmware version: 79504ce[0m
+[0;32mI (741) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (746) main_task: Started on CPU0[0m
+[0;32mI (746) main_task: Calling app_main()[0m
+[0;32mI (756) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (756) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (766) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (766) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (776) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (786) 初始化NVS数据完成: 成功[0m
+[0;32mI (786) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (796) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) st7789: create esp_lcd_new_panel[0m
+[0;32mI (806) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m

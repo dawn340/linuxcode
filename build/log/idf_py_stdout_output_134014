@@ -1,0 +1,83 @@
+[1/5] cd /home/dawn/esp32/ble/build/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/dawn/esp32/ble/build/partition_table/partition-table.bin /home/dawn/esp32/ble/build/main.bin
+main.bin binary size 0x12f870 bytes. Smallest app partition is 0x200000 bytes. 0xd0790 bytes (41%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/dawn/esp32/ble/build/bootloader/esp-idf/esptool_py && /home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/dawn/esp32/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/dawn/esp32/ble/build/bootloader/bootloader.bin
+Bootloader binary size 0x56e0 bytes. 0x2920 bytes (32%) free.
+[2/3] cd /home/dawn/esp32/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/dawn/esp32/esp-idf -D "SERIAL_TOOL=/home/dawn/.espressif/python_env/idf5.2_py3.10_env/bin/python;;/home/dawn/esp32/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32c6" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/dawn/esp32/ble/build -P /home/dawn/esp32/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32c6 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x0 bootloader/bootloader.bin 0x10000 main.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port /dev/ttyACM0
+Connecting...
+Chip is ESP32-C6FH4 (QFN32) (revision v0.2)
+Features: WiFi 6, BT 5, IEEE802.15.4
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: a0:85:e3:ff:fe:ae:92:68
+BASE MAC: a0:85:e3:ae:92:68
+MAC_EXT: ff:fe
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x0013ffff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22240 bytes to 13325...
+Writing at 0x00000000... (100 %)
+Wrote 22240 bytes (13325 compressed) at 0x00000000 in 0.2 seconds (effective 1024.9 kbit/s)...
+Hash of data verified.
+Compressed 1243248 bytes to 673831...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001e363... (4 %)
+Writing at 0x0002cf4b... (7 %)
+Writing at 0x000341e1... (9 %)
+Writing at 0x0003e33c... (11 %)
+Writing at 0x000463c4... (14 %)
+Writing at 0x0004c4d2... (16 %)
+Writing at 0x00052998... (19 %)
+Writing at 0x0005a30a... (21 %)
+Writing at 0x00062418... (23 %)
+Writing at 0x000693de... (26 %)
+Writing at 0x0006f531... (28 %)
+Writing at 0x000759a5... (30 %)
+Writing at 0x0007c030... (33 %)
+Writing at 0x00082b7d... (35 %)
+Writing at 0x0008a5c8... (38 %)
+Writing at 0x00090a0a... (40 %)
+Writing at 0x0009845b... (42 %)
+Writing at 0x0009faf0... (45 %)
+Writing at 0x000a76be... (47 %)
+Writing at 0x000ae6b2... (50 %)
+Writing at 0x000b59b2... (52 %)
+Writing at 0x000bd870... (54 %)
+Writing at 0x000c504a... (57 %)
+Writing at 0x000cda9c... (59 %)
+Writing at 0x000d59c6... (61 %)
+Writing at 0x000dc786... (64 %)
+Writing at 0x000e3c3d... (66 %)
+Writing at 0x000e9b7c... (69 %)
+Writing at 0x000efc4d... (71 %)
+Writing at 0x000f6102... (73 %)
+Writing at 0x000fc29b... (76 %)
+Writing at 0x0010289d... (78 %)
+Writing at 0x00108812... (80 %)
+Writing at 0x0010e809... (83 %)
+Writing at 0x00115a3d... (85 %)
+Writing at 0x0011cf19... (88 %)
+Writing at 0x001237d8... (90 %)
+Writing at 0x0012a3a4... (92 %)
+Writing at 0x001300e0... (95 %)
+Writing at 0x00136bbf... (97 %)
+Writing at 0x0013e6f2... (100 %)
+Wrote 1243248 bytes (673831 compressed) at 0x00010000 in 4.3 seconds (effective 2309.8 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 104...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (104 compressed) at 0x00008000 in 0.0 seconds (effective 1099.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

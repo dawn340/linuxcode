@@ -1,0 +1,3401 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40030d1a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (137) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (150) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (331) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (339) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (347) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (347) boot: Disabling RNG early entropy source...[0m
+[0;32mI (359) cpu_start: Unicore app[0m
+[0;33mW (368) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (375) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (375) cpu_start: Application information:[0m
+[0;32mI (378) cpu_start: Project name:     main[0m
+[0;32mI (383) cpu_start: App version:      1[0m
+[0;32mI (387) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (393) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (399) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (405) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (410) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (415) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (420) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (427) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (433) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (439) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (446) spi_flash: detected chip: generic[0m
+[0;32mI (450) spi_flash: flash io: dio[0m
+[0;33mW (454) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (467) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (478) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (485) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (492) coexist: coex firmware version: 79504ce[0m
+[0;32mI (497) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (502) main_task: Started on CPU0[0m
+[0;32mI (502) main_task: Calling app_main()[0m
+[0;32mI (512) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (512) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (522) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (522) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (532) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (542) 初始化NVS数据完成: 成功[0m
+[0;32mI (542) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (552) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (562) st7789: create esp_lcd_new_panel[0m
+[0;32mI (562) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1412) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1412) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1422) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1432) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1462) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1462) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1462) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1462) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1542) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1562) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1562) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1562) BLE_CFG: advertising start successfully[0m
+[0;32mI (1572) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1572) main_task: Returned from app_main()[0m
+[0;31mE (1682) i2c: clear bus error[0m
+[0;31mE (1792) i2c: clear bus error[0m
+[0;31mE (1902) i2c: clear bus error[0m
+[0;31mE (2012) i2c: clear bus error[0m
+[0;31mE (2122) i2c: clear bus error[0m
+[0;31mE (2232) i2c: clear bus error[0m
+[0;31mE (2342) i2c: clear bus error[0m
+[0;31mE (2452) i2c: clear bus error[0m
+[0;31mE (2612) i2c: clear bus error[0m
+[0;31mE (2722) i2c: clear bus error[0m
+[0;31mE (2832) i2c: clear bus error[0m
+[0;31mE (2942) i2c: clear bus error[0m
+[0;31mE (3052) i2c: clear bus error[0m
+[0;31mE (3162) i2c: clear bus error[0m
+[0;31mE (3272) i2c: clear bus error[0m
+[0;31mE (3382) i2c: clear bus error[0m
+[0;31mE (3542) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3652) i2c: clear bus error[0m
+[0;31mE (3762) i2c: clear bus error[0m
+[0;31mE (3872) i2c: clear bus error[0m
+[0;31mE (3982) i2c: clear bus error[0m
+[0;31mE (4092) i2c: clear bus error[0m
+[0;31mE (4202) i2c: clear bus error[0m
+[0;31mE (4312) i2c: clear bus error[0m
+[0;31mE (4472) i2c: clear bus error[0m
+[0;31mE (4582) i2c: clear bus error[0m
+[0;31mE (4692) i2c: clear bus error[0m
+[0;31mE (4802) i2c: clear bus error[0m
+[0;31mE (4912) i2c: clear bus error[0m
+[0;31mE (5022) i2c: clear bus error[0m
+[0;31mE (5132) i2c: clear bus error[0m
+[0;31mE (5242) i2c: clear bus error[0m
+[0;31mE (5402) i2c: clear bus error[0m
+[0;31mE (5512) i2c: clear bus error[0m
+[0;31mE (5622) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5732) i2c: clear bus error[0m
+[0;31mE (5842) i2c: clear bus error[0m
+[0;31mE (5952) i2c: clear bus error[0m
+[0;31mE (6062) i2c: clear bus error[0m
+[0;31mE (6172) i2c: clear bus error[0m
+[0;31mE (6332) i2c: clear bus error[0m
+[0;31mE (6442) i2c: clear bus error[0m
+[0;31mE (6552) i2c: clear bus error[0m
+[0;31mE (6662) i2c: clear bus error[0m
+[0;31mE (6772) i2c: clear bus error[0m
+[0;31mE (6882) i2c: clear bus error[0m
+[0;31mE (6992) i2c: clear bus error[0m
+[0;31mE (7102) i2c: clear bus error[0m
+[0;31mE (7262) i2c: clear bus error[0m
+[0;31mE (7372) i2c: clear bus error[0m
+[0;31mE (7482) i2c: clear bus error[0m
+[0;31mE (7592) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7702) i2c: clear bus error[0m
+[0;31mE (7812) i2c: clear bus error[0m
+[0;31mE (7922) i2c: clear bus error[0m
+[0;31mE (8032) i2c: clear bus error[0m
+[0;31mE (8192) i2c: clear bus error[0m
+[0;31mE (8302) i2c: clear bus error[0m
+[0;31mE (8412) i2c: clear bus error[0m
+[0;31mE (8522) i2c: clear bus error[0m
+[0;31mE (8632) i2c: clear bus error[0m
+[0;31mE (8742) i2c: clear bus error[0m
+[0;31mE (8852) i2c: clear bus error[0m
+[0;31mE (8962) i2c: clear bus error[0m
+[0;31mE (9122) i2c: clear bus error[0m
+[0;31mE (9232) i2c: clear bus error[0m
+[0;31mE (9342) i2c: clear bus error[0m
+[0;31mE (9452) i2c: clear bus error[0m
+[0;31mE (9562) i2c: clear bus error[0m
+[0;31mE (9672) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (9782) i2c: clear bus error[0m
+[0;31mE (9892) i2c: clear bus error[0m
+[0;31mE (10052) i2c: clear bus error[0m
+[0;31mE (10162) i2c: clear bus error[0m
+[0;31mE (10272) i2c: clear bus error[0m
+[0;31mE (10382) i2c: clear bus error[0m
+[0;31mE (10492) i2c: clear bus error[0m
+[0;31mE (10602) i2c: clear bus error[0m
+[0;31mE (10712) i2c: clear bus error[0m
+[0;31mE (10822) i2c: clear bus error[0m
+[0;31mE (10982) i2c: clear bus error[0m
+[0;31mE (11092) i2c: clear bus error[0m
+[0;31mE (11202) i2c: clear bus error[0m
+[0;31mE (11312) i2c: clear bus error[0m
+[0;31mE (11422) i2c: clear bus error[0m
+[0;31mE (11532) i2c: clear bus error[0m
+[0;31mE (11642) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11752) i2c: clear bus error[0m
+[0;31mE (11912) i2c: clear bus error[0m
+[0;31mE (12022) i2c: clear bus error[0m
+[0;31mE (12132) i2c: clear bus error[0m
+[0;31mE (12242) i2c: clear bus error[0m
+[0;31mE (12352) i2c: clear bus error[0m
+[0;31mE (12462) i2c: clear bus error[0m
+[0;31mE (12572) i2c: clear bus error[0m
+[0;31mE (12682) i2c: clear bus error[0m
+[0;31mE (12842) i2c: clear bus error[0m
+[0;31mE (12952) i2c: clear bus error[0m
+[0;31mE (13062) i2c: clear bus error[0m
+[0;31mE (13172) i2c: clear bus error[0m
+[0;31mE (13282) i2c: clear bus error[0m
+[0;31mE (13392) i2c: clear bus error[0m
+[0;31mE (13502) i2c: clear bus error[0m
+[0;31mE (13612) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (13772) i2c: clear bus error[0m
+[0;31mE (13882) i2c: clear bus error[0m
+[0;31mE (13992) i2c: clear bus error[0m
+[0;31mE (14102) i2c: clear bus error[0m
+[0;31mE (14212) i2c: clear bus error[0m
+[0;31mE (14322) i2c: clear bus error[0m
+[0;31mE (14432) i2c: clear bus error[0m
+[0;31mE (14542) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (743) main_task: Started on CPU0[0m
+[0;32mI (743) main_task: Calling app_main()[0m
+[0;32mI (753) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (753) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (763) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (763) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (773) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (783) 初始化NVS数据完成: 成功[0m
+[0;32mI (783) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (793) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (803) st7789: create esp_lcd_new_panel[0m
+[0;32mI (803) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1653) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1653) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1663) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1673) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1703) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1703) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1703) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1703) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1783) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1803) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1803) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1803) BLE_CFG: advertising start successfully[0m
+[0;32mI (1813) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1813) main_task: Returned from app_main()[0m
+[0;31mE (1923) i2c: clear bus error[0m
+[0;31mE (2033) i2c: clear bus error[0m
+[0;31mE (2143) i2c: clear bus error[0m
+[0;31mE (2253) i2c: clear bus error[0m
+[0;31mE (2363) i2c: clear bus error[0m
+[0;31mE (2473) i2c: clear bus error[0m
+[0;31mE (2583) i2c: clear bus error[0m
+[0;31mE (2693) i2c: clear bus error[0m
+[0;31mE (2853) i2c: clear bus error[0m
+[0;31mE (2963) i2c: clear bus error[0m
+[0;31mE (3073) i2c: clear bus error[0m
+[0;31mE (3183) i2c: clear bus error[0m
+[0;31mE (3293) i2c: clear bus error[0m
+[0;31mE (3403) i2c: clear bus error[0m
+[0;31mE (3513) i2c: clear bus error[0m
+[0;31mE (3623) i2c: clear bus error[0m
+[0;31mE (3783) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3893) i2c: clear bus error[0m
+[0;31mE (4003) i2c: clear bus error[0m
+[0;31mE (4113) i2c: clear bus error[0m
+[0;31mE (4223) i2c: clear bus error[0m
+[0;31mE (4333) i2c: clear bus error[0m
+[0;31mE (4443) i2c: clear bus error[0m
+[0;31mE (4553) i2c: clear bus error[0m
+[0;31mE (4713) i2c: clear bus error[0m
+[0;31mE (4823) i2c: clear bus error[0m
+[0;31mE (4933) i2c: clear bus error[0m
+[0;31mE (5043) i2c: clear bus error[0m
+[0;31mE (5153) i2c: clear bus error[0m
+[0;31mE (5263) i2c: clear bus error[0m
+[0;31mE (5373) i2c: clear bus error[0m
+[0;31mE (5483) i2c: clear bus error[0m
+[0;31mE (5643) i2c: clear bus error[0m
+[0;31mE (5753) i2c: clear bus error[0m
+[0;31mE (5863) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5973) i2c: clear bus error[0m
+[0;31mE (6083) i2c: clear bus error[0m
+[0;31mE (6193) i2c: clear bus error[0m
+[0;31mE (6303) i2c: clear bus error[0m
+[0;31mE (6413) i2c: clear bus error[0m
+[0;31mE (6573) i2c: clear bus error[0m
+[0;31mE (6683) i2c: clear bus error[0m
+[0;31mE (6793) i2c: clear bus error[0m
+[0;31mE (6903) i2c: clear bus error[0m
+[0;31mE (7013) i2c: clear bus error[0m
+[0;31mE (7123) i2c: clear bus error[0m
+[0;31mE (7233) i2c: clear bus error[0m
+[0;31mE (7343) i2c: clear bus error[0m
+[0;31mE (7503) i2c: clear bus error[0m
+[0;31mE (7613) i2c: clear bus error[0m
+[0;31mE (7723) i2c: clear bus error[0m
+[0;31mE (7833) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7943) i2c: clear bus error[0m
+[0;31mE (8053) i2c: clear bus error[0m
+[0;31mE (8163) i2c: clear bus error[0m
+[0;31mE (8273) i2c: clear bus error[0m
+[0;31mE (8433) i2c: clear bus error[0m
+[0;31mE (8543) i2c: clear bus error[0m
+[0;31mE (8653) i2c: clear bus error[0m
+[0;31mE (8763) i2c: clear bus error[0m
+[0;31mE (8873) i2c: clear bus error[0m
+[0;31mE (8983) i2c: clear bus error[0m
+[0;31mE (9093) i2c: clear bus error[0m
+[0;31mE (9203) i2c: clear bus error[0m
+[0;31mE (9363) i2c: clear bus error[0m
+[0;31mE (9473) i2c: clear bus error[0m
+[0;31mE (9583) i2c: clear bus error[0m
+[0;31mE (9693) i2c: clear bus error[0m
+[0;31mE (9803) i2c: clear bus error[0m
+[0;31mE (9913) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10023) i2c: clear bus error[0m
+[0;31mE (10133) i2c: clear bus error[0m
+[0;31mE (10293) i2c: clear bus error[0m
+[0;31mE (10403) i2c: clear bus error[0m
+[0;31mE (10513) i2c: clear bus error[0m
+[0;31mE (10623) i2c: clear bus error[0m
+[0;31mE (10733) i2c: clear bus error[0m
+[0;31mE (10843) i2c: clear bus error[0m
+[0;31mE (10953) i2c: clear bus error[0m
+[0;31mE (11063) i2c: clear bus error[0m
+[0;31mE (11223) i2c: clear bus error[0m
+[0;31mE (11333) i2c: clear bus error[0m
+[0;31mE (11443) i2c: clear bus error[0m
+[0;31mE (11553) i2c: clear bus error[0m
+[0;31mE (11663) i2c: clear bus error[0m
+[0;31mE (11773) i2c: clear bus error[0m
+[0;31mE (11883) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11993) i2c: clear bus error[0m
+[0;31mE (12153) i2c: clear bus error[0m
+[0;31mE (12263) i2c: clear bus error[0m
+[0;31mE (12373) i2c: clear bus error[0m
+[0;31mE (12483) i2c: clear bus error[0m
+[0;31mE (12593) i2c: clear bus error[0m
+[0;31mE (12703) i2c: clear bus error[0m
+[0;31mE (12813) i2c: clear bus error[0m
+[0;31mE (12923) i2c: clear bus error[0m
+[0;31mE (13083) i2c: clear bus error[0m
+[0;31mE (13193) i2c: clear bus error[0m
+[0;31mE (13303) i2c: clear bus error[0m
+[0;31mE (13413) i2c: clear bus error[0m
+[0;31mE (13523) i2c: clear bus error[0m
+[0;31mE (13633) i2c: clear bus error[0m
+[0;31mE (13743) i2c: clear bus error[0m
+[0;31mE (13853) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14013) i2c: clear bus error[0m
+[0;31mE (14123) i2c: clear bus error[0m
+[0;31mE (14233) i2c: clear bus error[0m
+[0;31mE (14343) i2c: clear bus error[0m
+[0;31mE (14453) i2c: clear bus error[0m
+[0;31mE (14563) i2c: clear bus error[0m
+[0;31mE (14673) i2c: clear bus error[0m
+[0;31mE (14783) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+408380b0: 0x00002946 0x00000000 0x00000000 0x00044120 0x00000000 0x00000000 0x00000000 0x00000000
+408380d0: 0x2e000000 0x46464646 0x46464646 0x000d4646 0x46464637 0x46464646 0x00374646 0x46464100
+408380f0: 0x46464646 0x0d464646 0x46410000 0x46464646 0x2e464646 0x04000000 0x0d090909 0x46464646
+40838110: 0x00000004 0x00000000 0x46464612 0x00000020 0x00000000 0x46462500 0x00000041 0x4083807c
+40838130: 0x000444db 0x4081d434 0x4081d434 0x00000000 0x00000004 0x00000000 0x00000000 0x00000000
+40838150: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x40838250 0x408382c8
+40838170: 0x408328d0 0x00000000 0x00000000 0x408381f8 0x408381a0 0x00000000 0x00000000 0x00000000
+40838190: 0x00000000 0x00000000 0x00000000 0x00000054 0x00000000 0x408381a0 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+[0;31mE (5642) i2c: clear bus error[0m
+[0;31mE (5752) i2c: clear bus error[0m
+[0;31mE (5862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5972) i2c: clear bus error[0m
+[0;31mE (6082) i2c: clear bus error[0m
+[0;31mE (6192) i2c: clear bus error[0m
+[0;31mE (6302) i2c: clear bus error[0m
+[0;31mE (6412) i2c: clear bus error[0m
+[0;31mE (6572) i2c: clear bus error[0m
+[0;31mE (6682) i2c: clear bus error[0m
+[0;31mE (6792) i2c: clear bus error[0m
+[0;31mE (6902) i2c: clear bus error[0m
+[0;31mE (7012) i2c: clear bus error[0m
+[0;31mE (7122) i2c: clear bus error[0m
+[0;31mE (7232) i2c: clear bus error[0m
+[0;31mE (7342) i2c: clear bus error[0m
+[0;31mE (7502) i2c: clear bus error[0m
+[0;31mE (7612) i2c: clear bus error[0m
+[0;31mE (7722) i2c: clear bus error[0m
+[0;31mE (7832) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7942) i2c: clear bus error[0m
+[0;31mE (8052) i2c: clear bus error[0m
+[0;31mE (8162) i2c: clear bus error[0m
+[0;31mE (8272) i2c: clear bus error[0m
+[0;31mE (8432) i2c: clear bus error[0m
+[0;31mE (8542) i2c: clear bus error[0m
+[0;31mE (8652) i2c: clear bus error[0m
+[0;31mE (8762) i2c: clear bus error[0m
+[0;31mE (8872) i2c: clear bus error[0m
+[0;31mE (8982) i2c: clear bus error[0m
+[0;31mE (9092) i2c: clear bus error[0m
+[0;31mE (9202) i2c: clear bus error[0m
+[0;31mE (9362) i2c: clear bus error[0m
+[0;31mE (9472) i2c: clear bus error[0m
+[0;31mE (9582) i2c: clear bus error[0m
+[0;31mE (9692) i2c: clear bus error[0m
+[0;31mE (9802) i2c: clear bus error[0m
+[0;31mE (9912) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10022) i2c: clear bus error[0m
+[0;31mE (10132) i2c: clear bus error[0m
+[0;31mE (10292) i2c: clear bus error[0m
+[0;31mE (10402) i2c: clear bus error[0m
+[0;31mE (10512) i2c: clear bus error[0m
+[0;31mE (10622) i2c: clear bus error[0m
+[0;31mE (10732) i2c: clear bus error[0m
+[0;31mE (10842) i2c: clear bus error[0m
+[0;31mE (10952) i2c: clear bus error[0m
+[0;31mE (11062) i2c: clear bus error[0m
+[0;31mE (11222) i2c: clear bus error[0m
+[0;31mE (11332) i2c: clear bus error[0m
+[0;31mE (11442) i2c: clear bus error[0m
+[0;31mE (11552) i2c: clear bus error[0m
+[0;31mE (11662) i2c: clear bus error[0m
+[0;31mE (11772) i2c: clear bus error[0m
+[0;31mE (11882) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11992) i2c: clear bus error[0m
+[0;31mE (12152) i2c: clear bus error[0m
+[0;31mE (12262) i2c: clear bus error[0m
+[0;31mE (12372) i2c: clear bus error[0m
+[0;31mE (12482) i2c: clear bus error[0m
+[0;31mE (12592) i2c: clear bus error[0m
+[0;31mE (12702) i2c: clear bus error[0m
+[0;31mE (12812) i2c: clear bus error[0m
+[0;31mE (12922) i2c: clear bus error[0m
+[0;31mE (13082) i2c: clear bus error[0m
+[0;31mE (13192) i2c: clear bus error[0m
+[0;31mE (13302) i2c: clear bus error[0m
+[0;31mE (13412) i2c: clear bus error[0m
+[0;31mE (13522) i2c: clear bus error[0m
+[0;31mE (13632) i2c: clear bus error[0m
+[0;31mE (13742) i2c: clear bus error[0m
+[0;31mE (13852) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14012) i2c: clear bus error[0m
+[0;31mE (14122) i2c: clear bus error[0m
+[0;31mE (14232) i2c: clear bus error[0m
+[0;31mE (14342) i2c: clear bus error[0m
+[0;31mE (14452) i2c: clear bus error[0m
+[0;31mE (14562) i2c: clear bus error[0m
+[0;31mE (14672) i2c: clear bus error[0m
+[0;31mE (14782) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+[0;31mE (5642) i2c: clear bus error[0m
+[0;31mE (5752) i2c: clear bus error[0m
+[0;31mE (5862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5972) i2c: clear bus error[0m
+[0;31mE (6082) i2c: clear bus error[0m
+[0;31mE (6192) i2c: clear bus error[0m
+[0;31mE (6302) i2c: clear bus error[0m
+[0;31mE (6412) i2c: clear bus error[0m
+[0;31mE (6572) i2c: clear bus error[0m
+[0;31mE (6682) i2c: clear bus error[0m
+[0;31mE (6792) i2c: clear bus error[0m
+[0;31mE (6902) i2c: clear bus error[0m
+[0;31mE (7012) i2c: clear bus error[0m
+[0;31mE (7122) i2c: clear bus error[0m
+[0;31mE (7232) i2c: clear bus error[0m
+[0;31mE (7342) i2c: clear bus error[0m
+[0;31mE (7502) i2c: clear bus error[0m
+[0;31mE (7612) i2c: clear bus error[0m
+[0;31mE (7722) i2c: clear bus error[0m
+[0;31mE (7832) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7942) i2c: clear bus error[0m
+[0;31mE (8052) i2c: clear bus error[0m
+[0;31mE (8162) i2c: clear bus error[0m
+[0;31mE (8272) i2c: clear bus error[0m
+[0;31mE (8432) i2c: clear bus error[0m
+[0;31mE (8542) i2c: clear bus error[0m
+[0;31mE (8652) i2c: clear bus error[0m
+[0;31mE (8762) i2c: clear bus error[0m
+[0;31mE (8872) i2c: clear bus error[0m
+[0;31mE (8982) i2c: clear bus error[0m
+[0;31mE (9092) i2c: clear bus error[0m
+[0;31mE (9202) i2c: clear bus error[0m
+[0;31mE (9362) i2c: clear bus error[0m
+[0;31mE (9472) i2c: clear bus error[0m
+[0;31mE (9582) i2c: clear bus error[0m
+[0;31mE (9692) i2c: clear bus error[0m
+[0;31mE (9802) i2c: clear bus error[0m
+[0;31mE (9912) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10022) i2c: clear bus error[0m
+[0;31mE (10132) i2c: clear bus error[0m
+[0;31mE (10292) i2c: clear bus error[0m
+[0;31mE (10402) i2c: clear bus error[0m
+[0;31mE (10512) i2c: clear bus error[0m
+[0;31mE (10622) i2c: clear bus error[0m
+[0;31mE (10732) i2c: clear bus error[0m
+[0;31mE (10842) i2c: clear bus error[0m
+[0;31mE (10952) i2c: clear bus error[0m
+[0;31mE (11062) i2c: clear bus error[0m
+[0;31mE (11222) i2c: clear bus error[0m
+[0;31mE (11332) i2c: clear bus error[0m
+[0;31mE (11442) i2c: clear bus error[0m
+[0;31mE (11552) i2c: clear bus error[0m
+[0;31mE (11662) i2c: clear bus error[0m
+[0;31mE (11772) i2c: clear bus error[0m
+[0;31mE (11882) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11992) i2c: clear bus error[0m
+[0;31mE (12152) i2c: clear bus error[0m
+[0;31mE (12262) i2c: clear bus error[0m
+[0;31mE (12372) i2c: clear bus error[0m
+[0;31mE (12482) i2c: clear bus error[0m
+[0;31mE (12592) i2c: clear bus error[0m
+[0;31mE (12702) i2c: clear bus error[0m
+[0;31mE (12812) i2c: clear bus error[0m
+[0;31mE (12922) i2c: clear bus error[0m
+[0;31mE (13082) i2c: clear bus error[0m
+[0;31mE (13192) i2c: clear bus error[0m
+[0;31mE (13302) i2c: clear bus error[0m
+[0;31mE (13412) i2c: clear bus error[0m
+[0;31mE (13522) i2c: clear bus error[0m
+[0;31mE (13632) i2c: clear bus error[0m
+[0;31mE (13742) i2c: clear bus error[0m
+[0;31mE (13852) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14012) i2c: clear bus error[0m
+[0;31mE (14122) i2c: clear bus error[0m
+[0;31mE (14232) i2c: clear bus error[0m
+[0;31mE (14342) i2c: clear bus error[0m
+[0;31mE (14452) i2c: clear bus error[0m
+[0;31mE (14562) i2c: clear bus error[0m
+[0;31mE (14672) i2c: clear bus error[0m
+[0;31mE (14782) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+[0;31mE (1932) i2c: clear bus error[0m
+[0;31mE (2042) i2c: clear bus error[0m
+[0;31mE (2152) i2c: clear bus error[0m
+[0;31mE (2262) i2c: clear bus error[0m
+[0;31mE (2372) i2c: clear bus error[0m
+[0;31mE (2482) i2c: clear bus error[0m
+[0;31mE (2592) i2c: clear bus error[0m
+[0;31mE (2702) i2c: clear bus error[0m
+[0;31mE (2862) i2c: clear bus error[0m
+[0;31mE (2972) i2c: clear bus error[0m
+[0;31mE (3082) i2c: clear bus error[0m
+[0;31mE (3192) i2c: clear bus error[0m
+[0;31mE (3302) i2c: clear bus error[0m
+[0;31mE (3412) i2c: clear bus error[0m
+[0;31mE (3522) i2c: clear bus error[0m
+[0;31mE (3632) i2c: clear bus error[0m
+[0;31mE (3792) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3902) i2c: clear bus error[0m
+[0;31mE (4012) i2c: clear bus error[0m
+[0;31mE (4122) i2c: clear bus error[0m
+[0;31mE (4232) i2c: clear bus error[0m
+[0;31mE (4342) i2c: clear bus error[0m
+[0;31mE (4452) i2c: clear bus error[0m
+[0;31mE (4562) i2c: clear bus error[0m
+[0;31mE (4722) i2c: clear bus error[0m
+[0;31mE (4832) i2c: clear bus error[0m
+[0;31mE (4942) i2c: clear bus error[0m
+[0;31mE (5052) i2c: clear bus error[0m
+[0;31mE (5162) i2c: clear bus error[0m
+[0;31mE (5272) i2c: clear bus error[0m
+[0;31mE (5382) i2c: clear bus error[0m
+[0;31mE (5492) i2c: clear bus error[0m
+[0;31mE (5652) i2c: clear bus error[0m
+[0;31mE (5762) i2c: clear bus error[0m
+[0;31mE (5872) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5982) i2c: clear bus error[0m
+[0;31mE (6092) i2c: clear bus error[0m
+[0;31mE (6202) i2c: clear bus error[0m
+[0;31mE (6312) i2c: clear bus error[0m
+[0;31mE (6422) i2c: clear bus error[0m
+[0;31mE (6582) i2c: clear bus error[0m
+[0;31mE (6692) i2c: clear bus error[0m
+[0;31mE (6802) i2c: clear bus error[0m
+[0;31mE (6912) i2c: clear bus error[0m
+[0;31mE (7022) i2c: clear bus error[0m
+[0;31mE (7132) i2c: clear bus error[0m
+[0;31mE (7242) i2c: clear bus error[0m
+[0;31mE (7352) i2c: clear bus error[0m
+[0;31mE (7512) i2c: clear bus error[0m
+[0;31mE (7622) i2c: clear bus error[0m
+[0;31mE (7732) i2c: clear bus error[0m
+[0;31mE (7842) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7952) i2c: clear bus error[0m
+[0;31mE (8062) i2c: clear bus error[0m
+[0;31mE (8172) i2c: clear bus error[0m
+[0;31mE (8282) i2c: clear bus error[0m
+[0;31mE (8442) i2c: clear bus error[0m
+[0;31mE (8552) i2c: clear bus error[0m
+[0;31mE (8662) i2c: clear bus error[0m
+[0;31mE (8772) i2c: clear bus error[0m
+[0;31mE (8882) i2c: clear bus error[0m
+[0;31mE (8992) i2c: clear bus error[0m
+[0;31mE (9102) i2c: clear bus error[0m
+[0;31mE (9212) i2c: clear bus error[0m
+[0;31mE (9372) i2c: clear bus error[0m
+[0;31mE (9482) i2c: clear bus error[0m
+[0;31mE (9592) i2c: clear bus error[0m
+[0;31mE (9702) i2c: clear bus error[0m
+[0;31mE (9812) i2c: clear bus error[0m
+[0;31mE (9922) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10032) i2c: clear bus error[0m
+[0;31mE (10142) i2c: clear bus error[0m
+[0;31mE (10302) i2c: clear bus error[0m
+[0;31mE (10412) i2c: clear bus error[0m
+[0;31mE (10522) i2c: clear bus error[0m
+[0;31mE (10632) i2c: clear bus error[0m
+[0;31mE (10742) i2c: clear bus error[0m
+[0;31mE (10852) i2c: clear bus error[0m
+[0;31mE (10962) i2c: clear bus error[0m
+[0;31mE (11072) i2c: clear bus error[0m
+[0;31mE (11232) i2c: clear bus error[0m
+[0;31mE (11342) i2c: clear bus error[0m
+[0;31mE (11452) i2c: clear bus error[0m
+[0;31mE (11562) i2c: clear bus error[0m
+[0;31mE (11672) i2c: clear bus error[0m
+[0;31mE (11782) i2c: clear bus error[0m
+[0;31mE (11892) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (12002) i2c: clear bus error[0m
+[0;31mE (12162) i2c: clear bus error[0m
+[0;31mE (12272) i2c: clear bus error[0m
+[0;31mE (12382) i2c: clear bus error[0m
+[0;31mE (12492) i2c: clear bus error[0m
+[0;31mE (12602) i2c: clear bus error[0m
+[0;31mE (12712) i2c: clear bus error[0m
+[0;31mE (12822) i2c: clear bus error[0m
+[0;31mE (12932) i2c: clear bus error[0m
+[0;31mE (13092) i2c: clear bus error[0m
+[0;31mE (13202) i2c: clear bus error[0m
+[0;31mE (13312) i2c: clear bus error[0m
+[0;31mE (13422) i2c: clear bus error[0m
+[0;31mE (13532) i2c: clear bus error[0m
+[0;31mE (13642) i2c: clear bus error[0m
+[0;31mE (13752) i2c: clear bus error[0m
+[0;31mE (13862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14022) i2c: clear bus error[0m
+[0;31mE (14132) i2c: clear bus error[0m
+[0;31mE (14242) i2c: clear bus error[0m
+[0;31mE (14352) i2c: clear bus error[0m
+[0;31mE (14462) i2c: clear bus error[0m
+[0;31mE (14572) i2c: clear bus error[0m
+[0;31mE (14682) i2c: clear bus error[0m
+[0;31mE (14792) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+[0;31mE (5642) i2c: clear bus error[0m
+[0;31mE (5752) i2c: clear bus error[0m
+[0;31mE (5862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5972) i2c: clear bus error[0m
+[0;31mE (6082) i2c: clear bus error[0m
+[0;31mE (6192) i2c: clear bus error[0m
+[0;31mE (6302) i2c: clear bus error[0m
+[0;31mE (6412) i2c: clear bus error[0m
+[0;31mE (6572) i2c: clear bus error[0m
+[0;31mE (6682) i2c: clear bus error[0m
+[0;31mE (6792) i2c: clear bus error[0m
+[0;31mE (6902) i2c: clear bus error[0m
+[0;31mE (7012) i2c: clear bus error[0m
+[0;31mE (7122) i2c: clear bus error[0m
+[0;31mE (7232) i2c: clear bus error[0m
+[0;31mE (7342) i2c: clear bus error[0m
+[0;31mE (7502) i2c: clear bus error[0m
+[0;31mE (7612) i2c: clear bus error[0m
+[0;31mE (7722) i2c: clear bus error[0m
+[0;31mE (7832) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7942) i2c: clear bus error[0m
+[0;31mE (8052) i2c: clear bus error[0m
+[0;31mE (8162) i2c: clear bus error[0m
+[0;31mE (8272) i2c: clear bus error[0m
+[0;31mE (8432) i2c: clear bus error[0m
+[0;31mE (8542) i2c: clear bus error[0m
+[0;31mE (8652) i2c: clear bus error[0m
+[0;31mE (8762) i2c: clear bus error[0m
+[0;31mE (8872) i2c: clear bus error[0m
+[0;31mE (8982) i2c: clear bus error[0m
+[0;31mE (9092) i2c: clear bus error[0m
+[0;31mE (9202) i2c: clear bus error[0m
+[0;31mE (9362) i2c: clear bus error[0m
+[0;31mE (9472) i2c: clear bus error[0m
+[0;31mE (9582) i2c: clear bus error[0m
+[0;31mE (9692) i2c: clear bus error[0m
+[0;31mE (9802) i2c: clear bus error[0m
+[0;31mE (9912) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10022) i2c: clear bus error[0m
+[0;31mE (10132) i2c: clear bus error[0m
+[0;31mE (10292) i2c: clear bus error[0m
+[0;31mE (10402) i2c: clear bus error[0m
+[0;31mE (10512) i2c: clear bus error[0m
+[0;31mE (10622) i2c: clear bus error[0m
+[0;31mE (10732) i2c: clear bus error[0m
+[0;31mE (10842) i2c: clear bus error[0m
+[0;31mE (10952) i2c: clear bus error[0m
+[0;31mE (11062) i2c: clear bus error[0m
+[0;31mE (11222) i2c: clear bus error[0m
+[0;31mE (11332) i2c: clear bus error[0m
+[0;31mE (11442) i2c: clear bus error[0m
+[0;31mE (11552) i2c: clear bus error[0m
+[0;31mE (11662) i2c: clear bus error[0m
+[0;31mE (11772) i2c: clear bus error[0m
+[0;31mE (11882) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11992) i2c: clear bus error[0m
+[0;31mE (12152) i2c: clear bus error[0m
+[0;31mE (12262) i2c: clear bus error[0m
+[0;31mE (12372) i2c: clear bus error[0m
+[0;31mE (12482) i2c: clear bus error[0m
+[0;31mE (12592) i2c: clear bus error[0m
+[0;31mE (12702) i2c: clear bus error[0m
+[0;31mE (12812) i2c: clear bus error[0m
+[0;31mE (12922) i2c: clear bus error[0m
+[0;31mE (13082) i2c: clear bus error[0m
+[0;31mE (13192) i2c: clear bus error[0m
+[0;31mE (13302) i2c: clear bus error[0m
+[0;31mE (13412) i2c: clear bus error[0m
+[0;31mE (13522) i2c: clear bus error[0m
+[0;31mE (13632) i2c: clear bus error[0m
+[0;31mE (13742) i2c: clear bus error[0m
+[0;31mE (13852) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14012) i2c: clear bus error[0m
+[0;31mE (14122) i2c: clear bus error[0m
+[0;31mE (14232) i2c: clear bus error[0m
+[0;31mE (14342) i2c: clear bus error[0m
+[0;31mE (14452) i2c: clear bus error[0m
+[0;31mE (14562) i2c: clear bus error[0m
+[0;31mE (14672) i2c: clear bus error[0m
+[0;31mE (14782) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+[0;31mE (1932) i2c: clear bus error[0m
+[0;31mE (2042) i2c: clear bus error[0m
+[0;31mE (2152) i2c: clear bus error[0m
+[0;31mE (2262) i2c: clear bus error[0m
+[0;31mE (2372) i2c: clear bus error[0m
+[0;31mE (2482) i2c: clear bus error[0m
+[0;31mE (2592) i2c: clear bus error[0m
+[0;31mE (2702) i2c: clear bus error[0m
+[0;31mE (2862) i2c: clear bus error[0m
+[0;31mE (2972) i2c: clear bus error[0m
+[0;31mE (3082) i2c: clear bus error[0m
+[0;31mE (3192) i2c: clear bus error[0m
+[0;31mE (3302) i2c: clear bus error[0m
+[0;31mE (3412) i2c: clear bus error[0m
+[0;31mE (3522) i2c: clear bus error[0m
+[0;31mE (3632) i2c: clear bus error[0m
+[0;31mE (3792) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3902) i2c: clear bus error[0m
+[0;31mE (4012) i2c: clear bus error[0m
+[0;31mE (4122) i2c: clear bus error[0m
+[0;31mE (4232) i2c: clear bus error[0m
+[0;31mE (4342) i2c: clear bus error[0m
+[0;31mE (4452) i2c: clear bus error[0m
+[0;31mE (4562) i2c: clear bus error[0m
+[0;31mE (4722) i2c: clear bus error[0m
+[0;31mE (4832) i2c: clear bus error[0m
+[0;31mE (4942) i2c: clear bus error[0m
+[0;31mE (5052) i2c: clear bus error[0m
+[0;31mE (5162) i2c: clear bus error[0m
+[0;31mE (5272) i2c: clear bus error[0m
+[0;31mE (5382) i2c: clear bus error[0m
+[0;31mE (5492) i2c: clear bus error[0m
+[0;31mE (5652) i2c: clear bus error[0m
+[0;31mE (5762) i2c: clear bus error[0m
+[0;31mE (5872) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5982) i2c: clear bus error[0m
+[0;31mE (6092) i2c: clear bus error[0m
+[0;31mE (6202) i2c: clear bus error[0m
+[0;31mE (6312) i2c: clear bus error[0m
+[0;31mE (6422) i2c: clear bus error[0m
+[0;31mE (6582) i2c: clear bus error[0m
+[0;31mE (6692) i2c: clear bus error[0m
+[0;31mE (6802) i2c: clear bus error[0m
+[0;31mE (6912) i2c: clear bus error[0m
+[0;31mE (7022) i2c: clear bus error[0m
+[0;31mE (7132) i2c: clear bus error[0m
+[0;31mE (7242) i2c: clear bus error[0m
+[0;31mE (7352) i2c: clear bus error[0m
+[0;31mE (7512) i2c: clear bus error[0m
+[0;31mE (7622) i2c: clear bus error[0m
+[0;31mE (7732) i2c: clear bus error[0m
+[0;31mE (7842) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7952) i2c: clear bus error[0m
+[0;31mE (8062) i2c: clear bus error[0m
+[0;31mE (8172) i2c: clear bus error[0m
+[0;31mE (8282) i2c: clear bus error[0m
+[0;31mE (8442) i2c: clear bus error[0m
+[0;31mE (8552) i2c: clear bus error[0m
+[0;31mE (8662) i2c: clear bus error[0m
+[0;31mE (8772) i2c: clear bus error[0m
+[0;31mE (8882) i2c: clear bus error[0m
+[0;31mE (8992) i2c: clear bus error[0m
+[0;31mE (9102) i2c: clear bus error[0m
+[0;31mE (9212) i2c: clear bus error[0m
+[0;31mE (9372) i2c: clear bus error[0m
+[0;31mE (9482) i2c: clear bus error[0m
+[0;31mE (9592) i2c: clear bus error[0m
+[0;31mE (9702) i2c: clear bus error[0m
+[0;31mE (9812) i2c: clear bus error[0m
+[0;31mE (9922) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10032) i2c: clear bus error[0m
+[0;31mE (10142) i2c: clear bus error[0m
+[0;31mE (10302) i2c: clear bus error[0m
+[0;31mE (10412) i2c: clear bus error[0m
+[0;31mE (10522) i2c: clear bus error[0m
+[0;31mE (10632) i2c: clear bus error[0m
+[0;31mE (10742) i2c: clear bus error[0m
+[0;31mE (10852) i2c: clear bus error[0m
+[0;31mE (10962) i2c: clear bus error[0m
+[0;31mE (11072) i2c: clear bus error[0m
+[0;31mE (11232) i2c: clear bus error[0m
+[0;31mE (11342) i2c: clear bus error[0m
+[0;31mE (11452) i2c: clear bus error[0m
+[0;31mE (11562) i2c: clear bus error[0m
+[0;31mE (11672) i2c: clear bus error[0m
+[0;31mE (11782) i2c: clear bus error[0m
+[0;31mE (11892) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (12002) i2c: clear bus error[0m
+[0;31mE (12162) i2c: clear bus error[0m
+[0;31mE (12272) i2c: clear bus error[0m
+[0;31mE (12382) i2c: clear bus error[0m
+[0;31mE (12492) i2c: clear bus error[0m
+[0;31mE (12602) i2c: clear bus error[0m
+[0;31mE (12712) i2c: clear bus error[0m
+[0;31mE (12822) i2c: clear bus error[0m
+[0;31mE (12932) i2c: clear bus error[0m
+[0;31mE (13092) i2c: clear bus error[0m
+[0;31mE (13202) i2c: clear bus error[0m
+[0;31mE (13312) i2c: clear bus error[0m
+[0;31mE (13422) i2c: clear bus error[0m
+[0;31mE (13532) i2c: clear bus error[0m
+[0;31mE (13642) i2c: clear bus error[0m
+[0;31mE (13752) i2c: clear bus error[0m
+[0;31mE (13862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14022) i2c: clear bus error[0m
+[0;31mE (14132) i2c: clear bus error[0m
+[0;31mE (14242) i2c: clear bus error[0m
+[0;31mE (14352) i2c: clear bus error[0m
+[0;31mE (14462) i2c: clear bus error[0m
+[0;31mE (14572) i2c: clear bus error[0m
+[0;31mE (14682) i2c: clear bus error[0m
+[0;31mE (14792) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+408380b0: 0x40838000 0x00000017 0x00001000 0x00000000 0x00000000 0x00000000 0x40838000 0x0004453f
+408380d0: 0x4081d434 0x4081d434 0x00020000 0x00060003 0x00020002 0x408380c8 0x00000023 0x4081d434
+408380f0: 0x4081d434 0x00000000 0xffffffff 0xffffffff 0xffffffff 0xffffffff 0x408380c8 0x00000017
+40838110: 0xe050e000 0x0000d400 0x00040002 0x00000001 0x408380c8 0x000444e7 0x4081d434 0x4081d434
+40838130: 0x000444db 0x4081d434 0x4081d434 0x00000000 0x00000004 0x00000000 0x00000000 0x00000000
+40838150: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x40838250 0x408382c8
+40838170: 0x408328d0 0x00000000 0x00000000 0x408381f8 0x408381a0 0x00000000 0x00000000 0x00000000
+40838190: 0x00000000 0x00000000 0x00000000 0x00000054 0x00000000 0x408381a0 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+[0;31mE (5642) i2c: clear bus error[0m
+[0;31mE (5752) i2c: clear bus error[0m
+[0;31mE (5862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5972) i2c: clear bus error[0m
+[0;31mE (6082) i2c: clear bus error[0m
+[0;31mE (6192) i2c: clear bus error[0m
+[0;31mE (6302) i2c: clear bus error[0m
+[0;31mE (6412) i2c: clear bus error[0m
+[0;31mE (6572) i2c: clear bus error[0m
+[0;31mE (6682) i2c: clear bus error[0m
+[0;31mE (6792) i2c: clear bus error[0m
+[0;31mE (6902) i2c: clear bus error[0m
+[0;31mE (7012) i2c: clear bus error[0m
+[0;31mE (7122) i2c: clear bus error[0m
+[0;31mE (7232) i2c: clear bus error[0m
+[0;31mE (7342) i2c: clear bus error[0m
+[0;31mE (7502) i2c: clear bus error[0m
+[0;31mE (7612) i2c: clear bus error[0m
+[0;31mE (7722) i2c: clear bus error[0m
+[0;31mE (7832) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7942) i2c: clear bus error[0m
+[0;31mE (8052) i2c: clear bus error[0m
+[0;31mE (8162) i2c: clear bus error[0m
+[0;31mE (8272) i2c: clear bus error[0m
+[0;31mE (8432) i2c: clear bus error[0m
+[0;31mE (8542) i2c: clear bus error[0m
+[0;31mE (8652) i2c: clear bus error[0m
+[0;31mE (8762) i2c: clear bus error[0m
+[0;31mE (8872) i2c: clear bus error[0m
+[0;31mE (8982) i2c: clear bus error[0m
+[0;31mE (9092) i2c: clear bus error[0m
+[0;31mE (9202) i2c: clear bus error[0m
+[0;31mE (9362) i2c: clear bus error[0m
+[0;31mE (9472) i2c: clear bus error[0m
+[0;31mE (9582) i2c: clear bus error[0m
+[0;31mE (9692) i2c: clear bus error[0m
+[0;31mE (9802) i2c: clear bus error[0m
+[0;31mE (9912) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10022) i2c: clear bus error[0m
+[0;31mE (10132) i2c: clear bus error[0m
+[0;31mE (10292) i2c: clear bus error[0m
+[0;31mE (10402) i2c: clear bus error[0m
+[0;31mE (10512) i2c: clear bus error[0m
+[0;31mE (10622) i2c: clear bus error[0m
+[0;31mE (10732) i2c: clear bus error[0m
+[0;31mE (10842) i2c: clear bus error[0m
+[0;31mE (10952) i2c: clear bus error[0m
+[0;31mE (11062) i2c: clear bus error[0m
+[0;31mE (11222) i2c: clear bus error[0m
+[0;31mE (11332) i2c: clear bus error[0m
+[0;31mE (11442) i2c: clear bus error[0m
+[0;31mE (11552) i2c: clear bus error[0m
+[0;31mE (11662) i2c: clear bus error[0m
+[0;31mE (11772) i2c: clear bus error[0m
+[0;31mE (11882) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11992) i2c: clear bus error[0m
+[0;31mE (12152) i2c: clear bus error[0m
+[0;31mE (12262) i2c: clear bus error[0m
+[0;31mE (12372) i2c: clear bus error[0m
+[0;31mE (12482) i2c: clear bus error[0m
+[0;31mE (12592) i2c: clear bus error[0m
+[0;31mE (12702) i2c: clear bus error[0m
+[0;31mE (12812) i2c: clear bus error[0m
+[0;31mE (12922) i2c: clear bus error[0m
+[0;31mE (13082) i2c: clear bus error[0m
+[0;31mE (13192) i2c: clear bus error[0m
+[0;31mE (13302) i2c: clear bus error[0m
+[0;31mE (13412) i2c: clear bus error[0m
+[0;31mE (13522) i2c: clear bus error[0m
+[0;31mE (13632) i2c: clear bus error[0m
+[0;31mE (13742) i2c: clear bus error[0m
+[0;31mE (13852) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14012) i2c: clear bus error[0m
+[0;31mE (14122) i2c: clear bus error[0m
+[0;31mE (14232) i2c: clear bus error[0m
+[0;31mE (14342) i2c: clear bus error[0m
+[0;31mE (14452) i2c: clear bus error[0m
+[0;31mE (14562) i2c: clear bus error[0m
+[0;31mE (14672) i2c: clear bus error[0m
+[0;31mE (14782) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+[0;31mE (1932) i2c: clear bus error[0m
+[0;31mE (2042) i2c: clear bus error[0m
+[0;31mE (2152) i2c: clear bus error[0m
+[0;31mE (2262) i2c: clear bus error[0m
+[0;31mE (2372) i2c: clear bus error[0m
+[0;31mE (2482) i2c: clear bus error[0m
+[0;31mE (2592) i2c: clear bus error[0m
+[0;31mE (2702) i2c: clear bus error[0m
+[0;31mE (2862) i2c: clear bus error[0m
+[0;31mE (2972) i2c: clear bus error[0m
+[0;31mE (3082) i2c: clear bus error[0m
+[0;31mE (3192) i2c: clear bus error[0m
+[0;31mE (3302) i2c: clear bus error[0m
+[0;31mE (3412) i2c: clear bus error[0m
+[0;31mE (3522) i2c: clear bus error[0m
+[0;31mE (3632) i2c: clear bus error[0m
+[0;31mE (3792) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3902) i2c: clear bus error[0m
+[0;31mE (4012) i2c: clear bus error[0m
+[0;31mE (4122) i2c: clear bus error[0m
+[0;31mE (4232) i2c: clear bus error[0m
+[0;31mE (4342) i2c: clear bus error[0m
+[0;31mE (4452) i2c: clear bus error[0m
+[0;31mE (4562) i2c: clear bus error[0m
+[0;31mE (4722) i2c: clear bus error[0m
+[0;31mE (4832) i2c: clear bus error[0m
+[0;31mE (4942) i2c: clear bus error[0m
+[0;31mE (5052) i2c: clear bus error[0m
+[0;31mE (5162) i2c: clear bus error[0m
+[0;31mE (5272) i2c: clear bus error[0m
+[0;31mE (5382) i2c: clear bus error[0m
+[0;31mE (5492) i2c: clear bus error[0m
+[0;31mE (5652) i2c: clear bus error[0m
+[0;31mE (5762) i2c: clear bus error[0m
+[0;31mE (5872) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5982) i2c: clear bus error[0m
+[0;31mE (6092) i2c: clear bus error[0m
+[0;31mE (6202) i2c: clear bus error[0m
+[0;31mE (6312) i2c: clear bus error[0m
+[0;31mE (6422) i2c: clear bus error[0m
+[0;31mE (6582) i2c: clear bus error[0m
+[0;31mE (6692) i2c: clear bus error[0m
+[0;31mE (6802) i2c: clear bus error[0m
+[0;31mE (6912) i2c: clear bus error[0m
+[0;31mE (7022) i2c: clear bus error[0m
+[0;31mE (7132) i2c: clear bus error[0m
+[0;31mE (7242) i2c: clear bus error[0m
+[0;31mE (7352) i2c: clear bus error[0m
+[0;31mE (7512) i2c: clear bus error[0m
+[0;31mE (7622) i2c: clear bus error[0m
+[0;31mE (7732) i2c: clear bus error[0m
+[0;31mE (7842) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7952) i2c: clear bus error[0m
+[0;31mE (8062) i2c: clear bus error[0m
+[0;31mE (8172) i2c: clear bus error[0m
+[0;31mE (8282) i2c: clear bus error[0m
+[0;31mE (8442) i2c: clear bus error[0m
+[0;31mE (8552) i2c: clear bus error[0m
+[0;31mE (8662) i2c: clear bus error[0m
+[0;31mE (8772) i2c: clear bus error[0m
+[0;31mE (8882) i2c: clear bus error[0m
+[0;31mE (8992) i2c: clear bus error[0m
+[0;31mE (9102) i2c: clear bus error[0m
+[0;31mE (9212) i2c: clear bus error[0m
+[0;31mE (9372) i2c: clear bus error[0m
+[0;31mE (9482) i2c: clear bus error[0m
+[0;31mE (9592) i2c: clear bus error[0m
+[0;31mE (9702) i2c: clear bus error[0m
+[0;31mE (9812) i2c: clear bus error[0m
+[0;31mE (9922) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10032) i2c: clear bus error[0m
+[0;31mE (10142) i2c: clear bus error[0m
+[0;31mE (10302) i2c: clear bus error[0m
+[0;31mE (10412) i2c: clear bus error[0m
+[0;31mE (10522) i2c: clear bus error[0m
+[0;31mE (10632) i2c: clear bus error[0m
+[0;31mE (10742) i2c: clear bus error[0m
+[0;31mE (10852) i2c: clear bus error[0m
+[0;31mE (10962) i2c: clear bus error[0m
+[0;31mE (11072) i2c: clear bus error[0m
+[0;31mE (11232) i2c: clear bus error[0m
+[0;31mE (11342) i2c: clear bus error[0m
+[0;31mE (11452) i2c: clear bus error[0m
+[0;31mE (11562) i2c: clear bus error[0m
+[0;31mE (11672) i2c: clear bus error[0m
+[0;31mE (11782) i2c: clear bus error[0m
+[0;31mE (11892) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (12002) i2c: clear bus error[0m
+[0;31mE (12162) i2c: clear bus error[0m
+[0;31mE (12272) i2c: clear bus error[0m
+[0;31mE (12382) i2c: clear bus error[0m
+[0;31mE (12492) i2c: clear bus error[0m
+[0;31mE (12602) i2c: clear bus error[0m
+[0;31mE (12712) i2c: clear bus error[0m
+[0;31mE (12822) i2c: clear bus error[0m
+[0;31mE (12932) i2c: clear bus error[0m
+[0;31mE (13092) i2c: clear bus error[0m
+[0;31mE (13202) i2c: clear bus error[0m
+[0;31mE (13312) i2c: clear bus error[0m
+[0;31mE (13422) i2c: clear bus error[0m
+[0;31mE (13532) i2c: clear bus error[0m
+[0;31mE (13642) i2c: clear bus error[0m
+[0;31mE (13752) i2c: clear bus error[0m
+[0;31mE (13862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14022) i2c: clear bus error[0m
+[0;31mE (14132) i2c: clear bus error[0m
+[0;31mE (14242) i2c: clear bus error[0m
+[0;31mE (14352) i2c: clear bus error[0m
+[0;31mE (14462) i2c: clear bus error[0m
+[0;31mE (14572) i2c: clear bus error[0m
+[0;31mE (14682) i2c: clear bus error[0m
+[0;31mE (14792) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4081f6cc  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+[0;31mE (5642) i2c: clear bus error[0m
+[0;31mE (5752) i2c: clear bus error[0m
+[0;31mE (5862) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (5972) i2c: clear bus error[0m
+[0;31mE (6082) i2c: clear bus error[0m
+[0;31mE (6192) i2c: clear bus error[0m
+[0;31mE (6302) i2c: clear bus error[0m
+[0;31mE (6412) i2c: clear bus error[0m
+[0;31mE (6572) i2c: clear bus error[0m
+[0;31mE (6682) i2c: clear bus error[0m
+[0;31mE (6792) i2c: clear bus error[0m
+[0;31mE (6902) i2c: clear bus error[0m
+[0;31mE (7012) i2c: clear bus error[0m
+[0;31mE (7122) i2c: clear bus error[0m
+[0;31mE (7232) i2c: clear bus error[0m
+[0;31mE (7342) i2c: clear bus error[0m
+[0;31mE (7502) i2c: clear bus error[0m
+[0;31mE (7612) i2c: clear bus error[0m
+[0;31mE (7722) i2c: clear bus error[0m
+[0;31mE (7832) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (7942) i2c: clear bus error[0m
+[0;31mE (8052) i2c: clear bus error[0m
+[0;31mE (8162) i2c: clear bus error[0m
+[0;31mE (8272) i2c: clear bus error[0m
+[0;31mE (8432) i2c: clear bus error[0m
+[0;31mE (8542) i2c: clear bus error[0m
+[0;31mE (8652) i2c: clear bus error[0m
+[0;31mE (8762) i2c: clear bus error[0m
+[0;31mE (8872) i2c: clear bus error[0m
+[0;31mE (8982) i2c: clear bus error[0m
+[0;31mE (9092) i2c: clear bus error[0m
+[0;31mE (9202) i2c: clear bus error[0m
+[0;31mE (9362) i2c: clear bus error[0m
+[0;31mE (9472) i2c: clear bus error[0m
+[0;31mE (9582) i2c: clear bus error[0m
+[0;31mE (9692) i2c: clear bus error[0m
+[0;31mE (9802) i2c: clear bus error[0m
+[0;31mE (9912) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (10022) i2c: clear bus error[0m
+[0;31mE (10132) i2c: clear bus error[0m
+[0;31mE (10292) i2c: clear bus error[0m
+[0;31mE (10402) i2c: clear bus error[0m
+[0;31mE (10512) i2c: clear bus error[0m
+[0;31mE (10622) i2c: clear bus error[0m
+[0;31mE (10732) i2c: clear bus error[0m
+[0;31mE (10842) i2c: clear bus error[0m
+[0;31mE (10952) i2c: clear bus error[0m
+[0;31mE (11062) i2c: clear bus error[0m
+[0;31mE (11222) i2c: clear bus error[0m
+[0;31mE (11332) i2c: clear bus error[0m
+[0;31mE (11442) i2c: clear bus error[0m
+[0;31mE (11552) i2c: clear bus error[0m
+[0;31mE (11662) i2c: clear bus error[0m
+[0;31mE (11772) i2c: clear bus error[0m
+[0;31mE (11882) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (11992) i2c: clear bus error[0m
+[0;31mE (12152) i2c: clear bus error[0m
+[0;31mE (12262) i2c: clear bus error[0m
+[0;31mE (12372) i2c: clear bus error[0m
+[0;31mE (12482) i2c: clear bus error[0m
+[0;31mE (12592) i2c: clear bus error[0m
+[0;31mE (12702) i2c: clear bus error[0m
+[0;31mE (12812) i2c: clear bus error[0m
+[0;31mE (12922) i2c: clear bus error[0m
+[0;31mE (13082) i2c: clear bus error[0m
+[0;31mE (13192) i2c: clear bus error[0m
+[0;31mE (13302) i2c: clear bus error[0m
+[0;31mE (13412) i2c: clear bus error[0m
+[0;31mE (13522) i2c: clear bus error[0m
+[0;31mE (13632) i2c: clear bus error[0m
+[0;31mE (13742) i2c: clear bus error[0m
+[0;31mE (13852) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (14012) i2c: clear bus error[0m
+[0;31mE (14122) i2c: clear bus error[0m
+[0;31mE (14232) i2c: clear bus error[0m
+[0;31mE (14342) i2c: clear bus error[0m
+[0;31mE (14452) i2c: clear bus error[0m
+[0;31mE (14562) i2c: clear bus error[0m
+[0;31mE (14672) i2c: clear bus error[0m
+[0;31mE (14782) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+[0;31mE (1922) i2c: clear bus error[0m
+[0;31mE (2032) i2c: clear bus error[0m
+[0;31mE (2142) i2c: clear bus error[0m
+[0;31mE (2252) i2c: clear bus error[0m
+[0;31mE (2362) i2c: clear bus error[0m
+[0;31mE (2472) i2c: clear bus error[0m
+[0;31mE (2582) i2c: clear bus error[0m
+[0;31mE (2692) i2c: clear bus error[0m
+[0;31mE (2852) i2c: clear bus error[0m
+[0;31mE (2962) i2c: clear bus error[0m
+[0;31mE (3072) i2c: clear bus error[0m
+[0;31mE (3182) i2c: clear bus error[0m
+[0;31mE (3292) i2c: clear bus error[0m
+[0;31mE (3402) i2c: clear bus error[0m
+[0;31mE (3512) i2c: clear bus error[0m
+[0;31mE (3622) i2c: clear bus error[0m
+[0;31mE (3782) i2c: clear bus error[0m
+电池总容量=11Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;31mE (3892) i2c: clear bus error[0m
+[0;31mE (4002) i2c: clear bus error[0m
+[0;31mE (4112) i2c: clear bus error[0m
+[0;31mE (4222) i2c: clear bus error[0m
+[0;31mE (4332) i2c: clear bus error[0m
+[0;31mE (4442) i2c: clear bus error[0m
+[0;31mE (4552) i2c: clear bus error[0m
+[0;31mE (4712) i2c: clear bus error[0m
+[0;31mE (4822) i2c: clear bus error[0m
+[0;31mE (4932) i2c: clear bus error[0m
+[0;31mE (5042) i2c: clear bus error[0m
+[0;31mE (5152) i2c: clear bus error[0m
+[0;31mE (5262) i2c: clear bus error[0m
+[0;31mE (5372) i2c: clear bus error[0m
+[0;31mE (5482) i2c: clear bus error[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x40832844  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (645) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1862) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+482	    *((volatile int *) 0) = 0; // NOLINT(clang-analyzer-core.NullDereference) should be an invalid operation on targets
+#0  panic_abort (details=details@entry=0x40816e4c <msg> "") at /home/dawn/esp32/esp-idf/components/esp_system/panic.c:482
+#1  0x408105a4 in vPortTaskWrapper (pxCode=<optimized out>, pvParameters=<optimized out>) at /home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:260
+
+
+
+ELF file SHA256: 42b591262
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v0.3[0m
+[0;32mI (31) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (36) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=3265ch (206428) map[0m
+[0;32mI (175) esp_image: segment 1: paddr=00042684 vaddr=40800000 size=0d994h ( 55700) load[0m
+[0;32mI (200) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e67a4h (944036) map[0m
+[0;32mI (556) esp_image: segment 3: paddr=001367cc vaddr=4080d994 size=08544h ( 34116) load[0m
+[0;32mI (572) esp_image: segment 4: paddr=0013ed18 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (587) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (588) boot: Disabling RNG early entropy source...[0m
+[0;32mI (599) cpu_start: Unicore app[0m
+[0;33mW (609) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (615) cpu_start: Pro cpu start user code[0m
+[0;32mI (615) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (616) cpu_start: Application information:[0m
+[0;32mI (618) cpu_start: Project name:     main[0m
+[0;32mI (623) cpu_start: App version:      1[0m
+[0;32mI (627) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (633) cpu_start: ELF file SHA256:  42b591262...[0m
+[0;32mI (639) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (646) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (650) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (655) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (660) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (667) heap_init: At 4081D420 len 0005F1F0 (380 KiB): RAM[0m
+[0;32mI (673) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (679) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (686) spi_flash: detected chip: generic[0m
+[0;32mI (690) spi_flash: flash io: dio[0m
+[0;33mW (694) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (707) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (718) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (725) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (732) coexist: coex firmware version: 79504ce[0m
+[0;32mI (737) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (742) main_task: Started on CPU0[0m
+[0;32mI (742) main_task: Calling app_main()[0m
+[0;32mI (752) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (752) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (762) BLE_NVS_NAME: Read total battery capacity from NVS: 11 mAh[0m
+[0;32mI (762) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (772) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (782) 初始化NVS数据完成: 成功[0m
+[0;32mI (782) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (792) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (802) st7789: create esp_lcd_new_panel[0m
+[0;32mI (802) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1652) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1662) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1672) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1702) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1702) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1702) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1702) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1782) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1802) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1802) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1802) BLE_CFG: advertising start successfully[0m
+[0;32mI (1812) SCREEN_SWITCH: 消息队列初始化成功[0m
+Scanning I2C bus...
+[0;32mI (1812) main_task: Returned from app_main()[0m
+Scan done.
+
+FreeRTOS: FreeRTOS Task "Voltage_acquisi" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4080054c  RA      : 0x408105a4  SP      : 0x40837db0  GP      : 0x408166e0  
+TP      : 0x40805884  T0      : 0x40028192  T1      : 0xffffffe0  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x40816e4c  A1      : 0x420f263b  
+A2      : 0x6f6e2067  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x4081a000  
+A6      : 0x00000020  A7      : 0x00000001  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000001  T4      : 0x4083285c  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+

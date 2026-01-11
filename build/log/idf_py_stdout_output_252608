@@ -1,0 +1,779 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x6c (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001a378
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=2ce48h (183880) map[0m
+[0;32mI (133) esp_image: segment 1: paddr=0003ce70 vaddr=40800000 size=031a8h ( 12712) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=e4d38h (937272) map[0m
+[0;32mI (317) esp_image: segment 3: paddr=00124d60 vaddr=408031a8 size=11830h ( 71728) load[0m
+[0;32mI (333) esp_image: segment 4: paddr=00136598 vaddr=408149e0 size=025e4h (  9700) load[0m
+[0;32mI (341) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (342) boot: Disabling RNG early entropy source...[0m
+[0;32mI (354) cpu_start: Unicore app[0m
+[0;33mW (363) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (369) cpu_start: Pro cpu start user code[0m
+[0;32mI (369) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (370) cpu_start: Application information:[0m
+[0;32mI (372) cpu_start: Project name:     main[0m
+[0;32mI (377) cpu_start: App version:      1[0m
+[0;32mI (381) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (387) cpu_start: ELF file SHA256:  9da3372fe...[0m
+[0;32mI (393) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (400) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (404) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (409) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (414) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (421) heap_init: At 4081BE60 len 000607B0 (385 KiB): RAM[0m
+[0;32mI (427) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (433) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (440) spi_flash: detected chip: generic[0m
+[0;32mI (444) spi_flash: flash io: dio[0m
+[0;33mW (448) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (461) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (468) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (475) coexist: coex firmware version: 79504ce[0m
+[0;32mI (481) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (486) main_task: Started on CPU0[0m
+[0;32mI (486) main_task: Calling app_main()[0m
+[0;32mI (496) BLE_NVS_NAME: Read total battery capacity from NVS: 5000 mAh[0m
+[0;32mI (496) BLE_NVS_NAME: Read charging voltage from NVS: 5000 V[0m
+[0;32mI (506) BLE_NVS_NAME: Read total battery capacity from NVS: 5000 mAh[0m
+[0;32mI (506) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (516) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (526) 初始化NVS数据完成: 成功[0m
+[0;32mI (526) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (536) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (546) st7789: create esp_lcd_new_panel[0m
+[0;32mI (546) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1396) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1396) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1406) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1416) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1426) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1426) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1436) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1436) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1516) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1526) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1536) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1536) BLE_CFG: advertising start successfully[0m
+[0;32mI (1546) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;32mI (1546) main_task: Returned from app_main()[0m
+[0;32mI (1626) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (1626) BLE_CFG: 7f 6f 35 11 8f 3d [0m
+[0;32mI (1626) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (1626) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (2036) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (2366) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (2666) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;33mW (3626) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (3626) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (3626) BLE_CFG: advertising start successfully[0m
+[0;32mI (4896) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (4896) BLE_CFG: 7f 6f 35 11 8f 3d [0m
+[0;32mI (4896) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (4896) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (5306) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (5996) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (6206) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;33mW (7196) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (7196) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (7196) BLE_CFG: advertising start successfully[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (12336) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (12336) BLE_CFG: 7f 6f 35 11 8f 3d [0m
+[0;32mI (12346) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (12346) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (12746) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (13106) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (13406) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (19586) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (19706) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;33mW (20096) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (20096) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (20096) BLE_CFG: advertising start successfully[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (24006) BLE_CFG: ESP_GATTS_CONNECT_EVT, conn_id = 0[0m
+[0;32mI (24006) BLE_CFG: 7f 6f 35 11 8f 3d [0m
+[0;32mI (24016) BLE_CFG: ESP_GATTS_CONF_EVT, status = 0, attr_handle 60[0m
+[0;32mI (24016) WEX_PORT: Sent WeXCube response: len=6, data=0xBE...[0m
+[0;32mI (24416) BLE_CFG: update connection params status = 0, min_int = 16, max_int = 32,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (24746) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (24976) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (24976) BLE_CFG: 01 00 [0m
+[0;32mI (25006) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (25006) BLE_CFG: 00 [0m
+[0;32mI (25046) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (25046) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (25046) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (26066) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (26066) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (27056) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (27056) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (28076) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (28076) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (29066) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (29066) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (30086) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (30086) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (31076) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (31076) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (31466) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (31586) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (32456) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (32766) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (32766) BLE_CFG: 01 00 [0m
+[0;32mI (32786) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (32786) BLE_CFG: 00 [0m
+[0;32mI (32806) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (32806) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (32846) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (33836) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (33836) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (34826) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (34826) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (35846) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (35846) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (36836) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (36836) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (37856) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (37856) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (38846) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (38846) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (39236) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (39356) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (40226) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (40546) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (40546) BLE_CFG: 01 00 [0m
+[0;32mI (40566) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (40566) BLE_CFG: 00 [0m
+[0;32mI (40616) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (40616) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (40616) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (41636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (41636) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (42626) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (42626) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (43646) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (43646) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (44636) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (44636) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (45626) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (45626) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (46646) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (46646) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (47036) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (47216) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (48026) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (48346) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (48346) BLE_CFG: 01 00 [0m
+[0;32mI (48366) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (48366) BLE_CFG: 00 [0m
+[0;32mI (48416) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (48416) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (48416) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (49406) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (49406) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (50426) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (50426) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (51416) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (51416) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (52436) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (52436) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (53426) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (53426) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (54446) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (54446) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (54836) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (54956) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (55826) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (56156) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (56156) BLE_CFG: 01 00 [0m
+[0;32mI (56176) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (56176) BLE_CFG: 00 [0m
+[0;32mI (56216) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (56216) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (56216) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (57236) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (57236) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (58256) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (58256) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (59246) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (59246) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (60236) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (60236) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (61256) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (61256) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (62246) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (62246) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (62636) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (62756) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (63626) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (63926) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (63926) BLE_CFG: 01 00 [0m
+[0;32mI (63946) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (63946) BLE_CFG: 00 [0m
+[0;32mI (63986) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (63986) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (63986) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (65006) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (65006) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (66026) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (66026) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (67016) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (67016) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (68006) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (68006) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (69026) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (69026) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (70016) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (70016) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (70406) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (70526) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (71396) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (71716) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (71716) BLE_CFG: 01 00 [0m
+[0;32mI (71736) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (71736) BLE_CFG: 00 [0m
+[0;32mI (71786) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (71786) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (71786) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (72806) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (72806) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (73826) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (73826) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (74816) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (74816) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (75806) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (75806) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (76796) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (76796) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (77816) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (77816) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (78206) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (78326) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (79196) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (79526) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (79526) BLE_CFG: 01 00 [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (79546) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (79546) BLE_CFG: 00 [0m
+[0;32mI (79586) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (79586) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (79586) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (80606) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (80606) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (81596) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (81596) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (82616) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (82616) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (83606) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (83606) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (84626) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (84626) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (85616) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (85616) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (85976) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (86096) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (86996) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (87326) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (87326) BLE_CFG: 01 00 [0m
+[0;32mI (87346) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (87346) BLE_CFG: 00 [0m
+[0;32mI (87386) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (87386) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (87386) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (88406) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (88406) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (89426) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (89426) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (90416) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (90416) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (91436) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (91436) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (92426) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (92426) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (93416) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (93416) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (93806) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (93986) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (94796) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (95116) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (95116) BLE_CFG: 01 00 [0m
+[0;32mI (95136) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (95136) BLE_CFG: 00 [0m
+[0;32mI (95186) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (95186) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (95186) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (96206) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (96206) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (97196) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (97196) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (98216) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (98216) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (99206) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (99206) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (100196) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (100196) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (101186) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (101186) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (101576) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (101696) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;32mI (102596) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (102916) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (102916) BLE_CFG: 01 00 [0m
+[0;32mI (102936) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (102936) BLE_CFG: 00 [0m
+[0;32mI (102986) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (102986) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (102986) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (104006) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (104006) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (104996) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (104996) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (105986) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (105986) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (106976) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (106976) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (108026) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (108026) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (108986) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (108986) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (109376) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (109496) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (110366) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (110676) BLE_CFG: GATT_WRITE_EVT, handle = 61, value len = 2, value :[0m
+[0;32mI (110676) BLE_CFG: 01 00 [0m
+[0;32mI (110696) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 1, value :[0m
+[0;32mI (110696) BLE_CFG: 00 [0m
+[0;32mI (110756) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (110756) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (110756) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (111776) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (111776) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (112736) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (112736) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (113756) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (113756) BLE_CFG: be 11 06 81 eb ed [0m
+[0;32mI (114746) BLE_CFG: GATT_WRITE_EVT, handle = 60, value len = 6, value :[0m
+[0;32mI (114746) BLE_CFG: be 11 06 81 eb ed [0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+[0;32mI (116066) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 6,latency = 0, timeout = 500[0m
+[0;32mI (116186) BLE_CFG: update connection params status = 0, min_int = 0, max_int = 0,conn_int = 24,latency = 0, timeout = 400[0m
+[0;33mW (116816) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;32mI (116816) BLE_CFG: ESP_GATTS_DISCONNECT_EVT, reason = 0x13[0m
+[0;32mI (116816) BLE_CFG: advertising start successfully[0m
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11
+电池总容量=5000, 充电电压=5000, 放空电压=1, 剩余电池容量=1, 低容量报警=11

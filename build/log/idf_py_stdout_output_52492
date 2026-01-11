@@ -1,0 +1,150 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x6f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001a378
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe6c
+load:0x4086e610,len:0x2f28
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.6-114-g2b20f03674-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Nov  2 2025 19:09:04[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v0.3[0m
+[0;32mI (32) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c6: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (78) boot:  2 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (89) esp_image: segment 0: paddr=00010020 vaddr=420f0020 size=330a4h (209060) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=000430cc vaddr=40800000 size=0cf4ch ( 53068) load[0m
+[0;32mI (150) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=e8294h (950932) map[0m
+[0;32mI (332) esp_image: segment 3: paddr=001382bc vaddr=4080cf4c size=08f8ch ( 36748) load[0m
+[0;32mI (341) esp_image: segment 4: paddr=00141250 vaddr=40815ee0 size=02604h (  9732) load[0m
+[0;32mI (349) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (349) boot: Disabling RNG early entropy source...[0m
+[0;32mI (361) cpu_start: Unicore app[0m
+[0;33mW (370) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (376) cpu_start: Pro cpu start user code[0m
+[0;32mI (377) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (377) cpu_start: Application information:[0m
+[0;32mI (380) cpu_start: Project name:     main[0m
+[0;32mI (384) cpu_start: App version:      1[0m
+[0;32mI (389) cpu_start: Compile time:     Nov  2 2025 19:08:55[0m
+[0;32mI (395) cpu_start: ELF file SHA256:  3a4c7eaac...[0m
+[0;32mI (400) cpu_start: ESP-IDF:          v5.2.6-114-g2b20f03674-dirty[0m
+[0;32mI (407) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (412) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (416) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (421) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (428) heap_init: At 4081D4B0 len 0005F160 (380 KiB): RAM[0m
+[0;32mI (435) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (441) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (448) spi_flash: detected chip: generic[0m
+[0;32mI (452) spi_flash: flash io: dio[0m
+[0;33mW (456) spi_flash: Detected size(8192k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;33mW (469) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (479) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (486) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (493) coexist: coex firmware version: 79504ce[0m
+[0;32mI (499) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (514) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (514) BLE_NVS_NAME: Read charging voltage from NVS: 111 V[0m
+[0;32mI (524) BLE_NVS_NAME: Read total battery capacity from NVS: 100000 mAh[0m
+[0;32mI (524) BLE_NVS_NAME: Read remaining battery capacity from NVS: 1 mAh[0m
+[0;32mI (534) BLE_NVS_NAME: Read name from NVS: ����
+[0;32mI (544) 初始化NVS数据完成: 成功[0m
+[0;32mI (544) gpio: GPIO[22]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (554) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (564) st7789: create esp_lcd_new_panel[0m
+[0;32mI (564) gpio: GPIO[15]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1414) gpio: GPIO[1]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1424) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1434) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1454) BLE_INIT: Using main XTAL as clock source, chip ver: 2[0m
+[0;32mI (1464) BLE_INIT: ble controller commit:[f0e815b][0m
+[0;32mI (1464) BLE_INIT: Bluetooth MAC: a0:85:e3:ae:92:6a[0m
+[0;32mI (1464) phy_init: phy_version 341,a6c8fe6,Jul 30 2025,18:34:11[0m
+[0;32mI (1544) phy: libbtbb version: a945109, Jul 30 2025, 18:34:25[0m
+[0;32mI (1564) BLE_CFG: create attribute table successfully, the number handle = 22
+[0m
+[0;32mI (1564) BLE_CFG: SERVICE_START_EVT, status 0, service_handle 40[0m
+[0;32mI (1564) BLE_CFG: advertising start successfully[0m
+[0;32mI (1564) SCREEN_SWITCH: 消息队列初始化成功[0m
+[0;32mI (1574) main_task: Returned from app_main()[0m
+[0;32mI (1604) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (2614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (3614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (4614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (5614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (6614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (7614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (8614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (9614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (10614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (11614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (12614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (13614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (14614) BAT: Vbat=3.857 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (15614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (16614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (17614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (18614) BAT: Vbat=3.857 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (19614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (20614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (21614) BAT: Vbat=3.849 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (22614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (23614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (24614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (25614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (26614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (27614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (28614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (29614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (30614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (31614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (32614) BAT: Vbat=3.857 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (33614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (34614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (35614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (36614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (37614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (38614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (39614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (40614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (41614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (42614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (43614) BAT: Vbat=3.853 V | I=0.008 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+[0;32mI (44614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m
+电池总容量=100000Ah, 充电电压=11.1V, 放空电压=0.1V, 剩余电池容量=1Ah, 低容量报警=1101Ah
+[0;32mI (45614) BAT: Vbat=3.853 V | I=0.007 A | P=0.030 W | 剩余=700.0 mAh (100.0%)[0m

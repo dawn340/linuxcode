@@ -1,0 +1,170 @@
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4001a48a: [0;33mets_sha_update[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4080054c: [0;33mpanic_abort[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m482[0m
+[0m--- 0x408105a4: [0;33mvPortTLSPointersDelCb[0m[0m at [0;32m/home/dawn/esp32/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c[0m[0m:[1;31m722[0m
+[0m--- 0x40805884: [0;33mr_ble_phy_init_registers[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m
+--- Backtrace:
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m
